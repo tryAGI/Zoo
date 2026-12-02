@@ -3247,6 +3247,15 @@
                 ],
                 "description": "Specifies which kind of FBX will be exported."
               },
+              "tessellation": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/TessellationOptions"
+                  }
+                ],
+                "description": "Settings used when generating a mesh from CAD surfaces.",
+                "nullable": true
+              },
               "type": {
                 "enum": [
                   "fbx"
@@ -3296,6 +3305,15 @@
                 "default": "embedded",
                 "description": "Specifies which kind of glTF 2.0 will be exported."
               },
+              "tessellation": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/TessellationOptions"
+                  }
+                ],
+                "description": "Tessellation to use when this export needs to generate a display mesh.",
+                "nullable": true
+              },
               "type": {
                 "enum": [
                   "gltf"
@@ -3325,6 +3343,15 @@
                   }
                 ],
                 "description": "Co-ordinate system of output data.\n\nDefaults to the [KittyCAD co-ordinate system].\n\n[KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html"
+              },
+              "tessellation": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/TessellationOptions"
+                  }
+                ],
+                "description": "Settings used when generating a mesh from CAD surfaces.",
+                "nullable": true
               },
               "type": {
                 "enum": [
@@ -3374,6 +3401,15 @@
                   }
                 ],
                 "description": "The storage for the output PLY file."
+              },
+              "tessellation": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/TessellationOptions"
+                  }
+                ],
+                "description": "Settings used when generating a mesh from CAD surfaces.",
+                "nullable": true
               },
               "type": {
                 "enum": [
@@ -3500,6 +3536,15 @@
                 ],
                 "description": "Export storage."
               },
+              "tessellation": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/TessellationOptions"
+                  }
+                ],
+                "description": "Settings used when generating a mesh from CAD surfaces.",
+                "nullable": true
+              },
               "type": {
                 "enum": [
                   "stl"
@@ -3556,6 +3601,40 @@
               "units"
             ],
             "type": "object"
+          }
+        ]
+      },
+      "TessellationOptions": {
+        "description": "Controls mesh generation for mesh exports.",
+        "properties": {
+          "mode": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/TessellationMode"
+              }
+            ],
+            "default": "accurate",
+            "description": "Tessellation mode. Defaults to accurate."
+          }
+        },
+        "type": "object"
+      },
+      "TessellationMode": {
+        "description": "Selects the purpose of the generated mesh.",
+        "oneOf": [
+          {
+            "description": "Generate a mesh for visualization.",
+            "enum": [
+              "visual"
+            ],
+            "type": "string"
+          },
+          {
+            "description": "Generate a mesh with the accurate tessellation settings.",
+            "enum": [
+              "accurate"
+            ],
+            "type": "string"
           }
         ]
       },

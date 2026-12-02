@@ -23,6 +23,12 @@ namespace Zoo
         public required global::Zoo.FbxStorage Storage { get; set; }
 
         /// <summary>
+        /// Settings used when generating a mesh from CAD surfaces.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("tessellation")]
+        public global::Zoo.TessellationOptions? Tessellation { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
@@ -44,6 +50,9 @@ namespace Zoo
         /// <param name="created">
         /// Timestamp override.
         /// </param>
+        /// <param name="tessellation">
+        /// Settings used when generating a mesh from CAD surfaces.
+        /// </param>
         /// <param name="type"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -51,10 +60,12 @@ namespace Zoo
         public OutputFormat3dVariant1(
             global::Zoo.FbxStorage storage,
             global::System.DateTime? created,
+            global::Zoo.TessellationOptions? tessellation,
             global::Zoo.OutputFormat3dVariant1Type type)
         {
             this.Created = created;
             this.Storage = storage;
+            this.Tessellation = tessellation;
             this.Type = type;
         }
 

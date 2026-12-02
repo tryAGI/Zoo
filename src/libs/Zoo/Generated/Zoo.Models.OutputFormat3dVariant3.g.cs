@@ -18,6 +18,12 @@ namespace Zoo
         public required global::Zoo.CoordinateSystem Coords { get; set; }
 
         /// <summary>
+        /// Settings used when generating a mesh from CAD surfaces.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("tessellation")]
+        public global::Zoo.TessellationOptions? Tessellation { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
@@ -51,6 +57,9 @@ namespace Zoo
         /// Export length unit.<br/>
         /// Defaults to millimeters.
         /// </param>
+        /// <param name="tessellation">
+        /// Settings used when generating a mesh from CAD surfaces.
+        /// </param>
         /// <param name="type"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -58,9 +67,11 @@ namespace Zoo
         public OutputFormat3dVariant3(
             global::Zoo.CoordinateSystem coords,
             global::Zoo.UnitLength units,
+            global::Zoo.TessellationOptions? tessellation,
             global::Zoo.OutputFormat3dVariant3Type type)
         {
             this.Coords = coords ?? throw new global::System.ArgumentNullException(nameof(coords));
+            this.Tessellation = tessellation;
             this.Type = type;
             this.Units = units;
         }

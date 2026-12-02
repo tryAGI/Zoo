@@ -698,263 +698,279 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant1Type? Type165 { get; set; }
+        public global::Zoo.TessellationOptions? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant2? Type166 { get; set; }
+        public global::Zoo.OutputFormat3dVariant1Type? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Zoo.GltfExportExtra>? Type167 { get; set; }
+        public global::Zoo.OutputFormat3dVariant2? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfExportExtra? Type168 { get; set; }
+        public global::System.Collections.Generic.IList<global::Zoo.GltfExportExtra>? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfPresentation? Type169 { get; set; }
+        public global::Zoo.GltfExportExtra? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfStorage? Type170 { get; set; }
+        public global::Zoo.GltfPresentation? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant2Type? Type171 { get; set; }
+        public global::Zoo.GltfStorage? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Zoo.NamedView>? Type172 { get; set; }
+        public global::Zoo.OutputFormat3dVariant2Type? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.NamedView? Type173 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Zoo.NamedView>? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant3? Type174 { get; set; }
+        public global::Zoo.NamedView? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant3Type? Type175 { get; set; }
+        public global::Zoo.OutputFormat3dVariant3? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant4? Type176 { get; set; }
+        public global::Zoo.OutputFormat3dVariant3Type? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.Selection? Type177 { get; set; }
+        public global::Zoo.OutputFormat3dVariant4? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.PlyStorage? Type178 { get; set; }
+        public global::Zoo.Selection? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant4Type? Type179 { get; set; }
+        public global::Zoo.PlyStorage? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant5? Type180 { get; set; }
+        public global::Zoo.OutputFormat3dVariant4Type? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepPresentation? Type181 { get; set; }
+        public global::Zoo.OutputFormat3dVariant5? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepSchema? Type182 { get; set; }
+        public global::Zoo.StepPresentation? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant5Type? Type183 { get; set; }
+        public global::Zoo.StepSchema? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant6? Type184 { get; set; }
+        public global::Zoo.OutputFormat3dVariant5Type? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StlStorage? Type185 { get; set; }
+        public global::Zoo.OutputFormat3dVariant6? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant6Type? Type186 { get; set; }
+        public global::Zoo.StlStorage? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant7? Type187 { get; set; }
+        public global::Zoo.OutputFormat3dVariant6Type? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.OutputFormat3dVariant7Type? Type188 { get; set; }
+        public global::Zoo.OutputFormat3dVariant7? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StlStorageVariant1? Type189 { get; set; }
+        public global::Zoo.OutputFormat3dVariant7Type? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StlStorageVariant2? Type190 { get; set; }
+        public global::Zoo.TessellationMode? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant1? Type191 { get; set; }
+        public global::Zoo.TessellationModeVariant1? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant1Type? Type192 { get; set; }
+        public global::Zoo.TessellationModeVariant2? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant2? Type193 { get; set; }
+        public global::Zoo.StlStorageVariant1? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant2Type? Type194 { get; set; }
+        public global::Zoo.StlStorageVariant2? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant3? Type195 { get; set; }
+        public global::Zoo.SelectionVariant1? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant3Type? Type196 { get; set; }
+        public global::Zoo.SelectionVariant1Type? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant4? Type197 { get; set; }
+        public global::Zoo.SelectionVariant2? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant4Type? Type198 { get; set; }
+        public global::Zoo.SelectionVariant2Type? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant5? Type199 { get; set; }
+        public global::Zoo.SelectionVariant3? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.SelectionVariant5Type? Type200 { get; set; }
+        public global::Zoo.SelectionVariant3Type? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.Visibility? Type201 { get; set; }
+        public global::Zoo.SelectionVariant4? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Guid>? Type202 { get; set; }
+        public global::Zoo.SelectionVariant4Type? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.Projection? Type203 { get; set; }
+        public global::Zoo.SelectionVariant5? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.ProjectionVariant1? Type204 { get; set; }
+        public global::Zoo.SelectionVariant5Type? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.ProjectionVariant1Type? Type205 { get; set; }
+        public global::Zoo.Visibility? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.ProjectionVariant2? Type206 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Guid>? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.ProjectionVariant2Type? Type207 { get; set; }
+        public global::Zoo.Projection? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.VisibilityVariant1? Type208 { get; set; }
+        public global::Zoo.ProjectionVariant1? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.VisibilityVariant2? Type209 { get; set; }
+        public global::Zoo.ProjectionVariant1Type? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepSchemaVariant1? Type210 { get; set; }
+        public global::Zoo.ProjectionVariant2? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepSchemaVariant2? Type211 { get; set; }
+        public global::Zoo.ProjectionVariant2Type? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepSchemaVariant3? Type212 { get; set; }
+        public global::Zoo.VisibilityVariant1? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepPresentationVariant1? Type213 { get; set; }
+        public global::Zoo.VisibilityVariant2? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.StepPresentationVariant2? Type214 { get; set; }
+        public global::Zoo.StepSchemaVariant1? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.PlyStorageVariant1? Type215 { get; set; }
+        public global::Zoo.StepSchemaVariant2? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.PlyStorageVariant2? Type216 { get; set; }
+        public global::Zoo.StepSchemaVariant3? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.PlyStorageVariant3? Type217 { get; set; }
+        public global::Zoo.StepPresentationVariant1? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfStorageVariant1? Type218 { get; set; }
+        public global::Zoo.StepPresentationVariant2? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfStorageVariant2? Type219 { get; set; }
+        public global::Zoo.PlyStorageVariant1? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfStorageVariant3? Type220 { get; set; }
+        public global::Zoo.PlyStorageVariant2? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfPresentationVariant1? Type221 { get; set; }
+        public global::Zoo.PlyStorageVariant3? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfPresentationVariant2? Type222 { get; set; }
+        public global::Zoo.GltfStorageVariant1? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfExportExtraVariant1? Type223 { get; set; }
+        public global::Zoo.GltfStorageVariant2? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfExportExtraVariant2? Type224 { get; set; }
+        public global::Zoo.GltfStorageVariant3? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfExportExtraVariant3? Type225 { get; set; }
+        public global::Zoo.GltfPresentationVariant1? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfExportExtraVariant4? Type226 { get; set; }
+        public global::Zoo.GltfPresentationVariant2? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.GltfExportExtraVariant5? Type227 { get; set; }
+        public global::Zoo.GltfExportExtraVariant1? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.FbxStorageVariant1? Type228 { get; set; }
+        public global::Zoo.GltfExportExtraVariant2? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Zoo.FbxStorageVariant2? Type229 { get; set; }
+        public global::Zoo.GltfExportExtraVariant3? Type229 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.GltfExportExtraVariant4? Type230 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.GltfExportExtraVariant5? Type231 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.FbxStorageVariant1? Type232 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.FbxStorageVariant2? Type233 { get; set; }
 
         /// <summary>
         ///
