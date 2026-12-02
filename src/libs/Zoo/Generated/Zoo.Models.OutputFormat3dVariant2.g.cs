@@ -42,6 +42,12 @@ namespace Zoo
         public global::Zoo.GltfStorage? Storage { get; set; }
 
         /// <summary>
+        /// Tessellation to use when this export needs to generate a display mesh.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("tessellation")]
+        public global::Zoo.TessellationOptions? Tessellation { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
@@ -75,6 +81,9 @@ namespace Zoo
         /// Specifies which kind of glTF 2.0 will be exported.<br/>
         /// Default Value: embedded
         /// </param>
+        /// <param name="tessellation">
+        /// Tessellation to use when this export needs to generate a display mesh.
+        /// </param>
         /// <param name="type"></param>
         /// <param name="views">
         /// Named views in the scene.
@@ -86,12 +95,14 @@ namespace Zoo
             global::System.Collections.Generic.IList<global::Zoo.GltfExportExtra>? extras,
             global::Zoo.GltfPresentation? presentation,
             global::Zoo.GltfStorage? storage,
+            global::Zoo.TessellationOptions? tessellation,
             global::Zoo.OutputFormat3dVariant2Type type,
             global::System.Collections.Generic.Dictionary<string, global::Zoo.NamedView>? views)
         {
             this.Extras = extras;
             this.Presentation = presentation;
             this.Storage = storage;
+            this.Tessellation = tessellation;
             this.Type = type;
             this.Views = views;
         }
