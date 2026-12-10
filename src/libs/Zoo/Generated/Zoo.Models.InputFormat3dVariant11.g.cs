@@ -4,24 +4,18 @@
 namespace Zoo
 {
     /// <summary>
-    /// SolidWorks part (SLDPRT) format.
+    /// The PLY Polygon File Format.
     /// </summary>
     public sealed partial class InputFormat3dVariant11
     {
         /// <summary>
         /// Co-ordinate system of input data.<br/>
-        /// Default Value: {"forward":{"axis":"z","direction":"positive"},"up":{"axis":"y","direction":"positive"}}
+        /// Defaults to the [KittyCAD co-ordinate system].<br/>
+        /// [KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("coords")]
-        public global::Zoo.CoordinateSystem? Coords { get; set; }
-
-        /// <summary>
-        /// Splits all closed faces into two open faces.<br/>
-        /// Defaults to `false` but is implicitly `true` when importing into the engine.<br/>
-        /// Default Value: false
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("split_closed_faces")]
-        public bool? SplitClosedFaces { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Zoo.CoordinateSystem Coords { get; set; }
 
         /// <summary>
         ///
@@ -29,6 +23,16 @@ namespace Zoo
         [global::System.Text.Json.Serialization.JsonPropertyName("type")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.InputFormat3dVariant11TypeJsonConverter))]
         public global::Zoo.InputFormat3dVariant11Type Type { get; set; }
+
+        /// <summary>
+        /// The units of the input data.<br/>
+        /// This is very important for correct scaling and when calculating physics properties like mass, etc.<br/>
+        /// Defaults to millimeters.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("units")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.UnitLengthJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Zoo.UnitLength Units { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -41,25 +45,26 @@ namespace Zoo
         /// </summary>
         /// <param name="coords">
         /// Co-ordinate system of input data.<br/>
-        /// Default Value: {"forward":{"axis":"z","direction":"positive"},"up":{"axis":"y","direction":"positive"}}
+        /// Defaults to the [KittyCAD co-ordinate system].<br/>
+        /// [KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html
         /// </param>
-        /// <param name="splitClosedFaces">
-        /// Splits all closed faces into two open faces.<br/>
-        /// Defaults to `false` but is implicitly `true` when importing into the engine.<br/>
-        /// Default Value: false
+        /// <param name="units">
+        /// The units of the input data.<br/>
+        /// This is very important for correct scaling and when calculating physics properties like mass, etc.<br/>
+        /// Defaults to millimeters.
         /// </param>
         /// <param name="type"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public InputFormat3dVariant11(
-            global::Zoo.CoordinateSystem? coords,
-            bool? splitClosedFaces,
+            global::Zoo.CoordinateSystem coords,
+            global::Zoo.UnitLength units,
             global::Zoo.InputFormat3dVariant11Type type)
         {
-            this.Coords = coords;
-            this.SplitClosedFaces = splitClosedFaces;
+            this.Coords = coords ?? throw new global::System.ArgumentNullException(nameof(coords));
             this.Type = type;
+            this.Units = units;
         }
 
         /// <summary>

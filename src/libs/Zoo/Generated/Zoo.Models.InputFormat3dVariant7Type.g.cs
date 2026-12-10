@@ -11,7 +11,7 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
-        Nx,
+        Inventor,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                InputFormat3dVariant7Type.Nx => "nx",
+                InputFormat3dVariant7Type.Inventor => "inventor",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "nx" => InputFormat3dVariant7Type.Nx,
+                "inventor" => InputFormat3dVariant7Type.Inventor,
                 _ => null,
             };
         }

@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
+    /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
     /// </summary>
     public enum FileExportFormatVariant6
     {
         /// <summary>
         ///
         /// </summary>
-        Step,
+        Ply,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileExportFormatVariant6.Step => "step",
+                FileExportFormatVariant6.Ply => "ply",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "step" => FileExportFormatVariant6.Step,
+                "ply" => FileExportFormatVariant6.Ply,
                 _ => null,
             };
         }

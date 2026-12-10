@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
+    /// Parasolid part format.
     /// </summary>
     public enum FileImportFormatVariant10
     {
         /// <summary>
         ///
         /// </summary>
-        Ply,
+        Parasolid,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant10.Ply => "ply",
+                FileImportFormatVariant10.Parasolid => "parasolid",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "ply" => FileImportFormatVariant10.Ply,
+                "parasolid" => FileImportFormatVariant10.Parasolid,
                 _ => null,
             };
         }

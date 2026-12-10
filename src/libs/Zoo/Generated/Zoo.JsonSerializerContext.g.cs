@@ -103,6 +103,10 @@ namespace Zoo
 
             typeof(global::Zoo.JsonConverters.FileExportFormatVariant8NullableJsonConverter),
 
+            typeof(global::Zoo.JsonConverters.FileExportFormatVariant9JsonConverter),
+
+            typeof(global::Zoo.JsonConverters.FileExportFormatVariant9NullableJsonConverter),
+
             typeof(global::Zoo.JsonConverters.CreatedAtSortModeVariant1JsonConverter),
 
             typeof(global::Zoo.JsonConverters.CreatedAtSortModeVariant1NullableJsonConverter),
@@ -206,6 +210,10 @@ namespace Zoo
             typeof(global::Zoo.JsonConverters.FileImportFormatVariant14JsonConverter),
 
             typeof(global::Zoo.JsonConverters.FileImportFormatVariant14NullableJsonConverter),
+
+            typeof(global::Zoo.JsonConverters.FileImportFormatVariant15JsonConverter),
+
+            typeof(global::Zoo.JsonConverters.FileImportFormatVariant15NullableJsonConverter),
 
             typeof(global::Zoo.JsonConverters.UnitLengthVariant1JsonConverter),
 
@@ -379,6 +387,10 @@ namespace Zoo
 
             typeof(global::Zoo.JsonConverters.InputFormat3dVariant14TypeNullableJsonConverter),
 
+            typeof(global::Zoo.JsonConverters.InputFormat3dVariant15TypeJsonConverter),
+
+            typeof(global::Zoo.JsonConverters.InputFormat3dVariant15TypeNullableJsonConverter),
+
             typeof(global::Zoo.JsonConverters.DirectionVariant1JsonConverter),
 
             typeof(global::Zoo.JsonConverters.DirectionVariant1NullableJsonConverter),
@@ -402,6 +414,14 @@ namespace Zoo
             typeof(global::Zoo.JsonConverters.StepImportTargetRepresentationVariant2JsonConverter),
 
             typeof(global::Zoo.JsonConverters.StepImportTargetRepresentationVariant2NullableJsonConverter),
+
+            typeof(global::Zoo.JsonConverters.IgesImportTargetRepresentationVariant1JsonConverter),
+
+            typeof(global::Zoo.JsonConverters.IgesImportTargetRepresentationVariant1NullableJsonConverter),
+
+            typeof(global::Zoo.JsonConverters.IgesImportTargetRepresentationVariant2JsonConverter),
+
+            typeof(global::Zoo.JsonConverters.IgesImportTargetRepresentationVariant2NullableJsonConverter),
 
             typeof(global::Zoo.JsonConverters.OutputFormat3dVariant1TypeJsonConverter),
 
@@ -430,6 +450,10 @@ namespace Zoo
             typeof(global::Zoo.JsonConverters.OutputFormat3dVariant7TypeJsonConverter),
 
             typeof(global::Zoo.JsonConverters.OutputFormat3dVariant7TypeNullableJsonConverter),
+
+            typeof(global::Zoo.JsonConverters.OutputFormat3dVariant8TypeJsonConverter),
+
+            typeof(global::Zoo.JsonConverters.OutputFormat3dVariant8TypeNullableJsonConverter),
 
             typeof(global::Zoo.JsonConverters.TessellationModeVariant1JsonConverter),
 
@@ -597,6 +621,8 @@ namespace Zoo
 
             typeof(global::Zoo.JsonConverters.StepImportTargetRepresentationJsonConverter),
 
+            typeof(global::Zoo.JsonConverters.IgesImportTargetRepresentationJsonConverter),
+
             typeof(global::Zoo.JsonConverters.OutputFormat3dJsonConverter),
 
             typeof(global::Zoo.JsonConverters.TessellationModeJsonConverter),
@@ -672,6 +698,7 @@ namespace Zoo
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileExportFormatVariant6), TypeInfoPropertyName = "FileExportFormatVariant62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileExportFormatVariant7), TypeInfoPropertyName = "FileExportFormatVariant72")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileExportFormatVariant8), TypeInfoPropertyName = "FileExportFormatVariant82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileExportFormatVariant9), TypeInfoPropertyName = "FileExportFormatVariant92")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.TextToCadResponseResultsPage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Zoo.TextToCadResponse>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.CreatedAtSortMode), TypeInfoPropertyName = "CreatedAtSortMode2")]
@@ -723,6 +750,7 @@ namespace Zoo
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileImportFormatVariant12), TypeInfoPropertyName = "FileImportFormatVariant122")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileImportFormatVariant13), TypeInfoPropertyName = "FileImportFormatVariant132")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileImportFormatVariant14), TypeInfoPropertyName = "FileImportFormatVariant142")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FileImportFormatVariant15), TypeInfoPropertyName = "FileImportFormatVariant152")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.UnitLengthVariant1), TypeInfoPropertyName = "UnitLengthVariant12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.UnitLengthVariant2), TypeInfoPropertyName = "UnitLengthVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.UnitLengthVariant3), TypeInfoPropertyName = "UnitLengthVariant32")]
@@ -765,6 +793,7 @@ namespace Zoo
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant5))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant5Type), TypeInfoPropertyName = "InputFormat3dVariant5Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.IgesImportTargetRepresentation), TypeInfoPropertyName = "IgesImportTargetRepresentation2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant6Type), TypeInfoPropertyName = "InputFormat3dVariant6Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant7))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant7Type), TypeInfoPropertyName = "InputFormat3dVariant7Type2")]
@@ -777,12 +806,14 @@ namespace Zoo
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant11))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant11Type), TypeInfoPropertyName = "InputFormat3dVariant11Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant12))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepImportTargetRepresentation), TypeInfoPropertyName = "StepImportTargetRepresentation2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant12Type), TypeInfoPropertyName = "InputFormat3dVariant12Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant13))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepImportTargetRepresentation), TypeInfoPropertyName = "StepImportTargetRepresentation2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant13Type), TypeInfoPropertyName = "InputFormat3dVariant13Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant14))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant14Type), TypeInfoPropertyName = "InputFormat3dVariant14Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant15))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.InputFormat3dVariant15Type), TypeInfoPropertyName = "InputFormat3dVariant15Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.AxisDirectionPair))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.Axis), TypeInfoPropertyName = "Axis2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.Direction), TypeInfoPropertyName = "Direction2")]
@@ -792,6 +823,8 @@ namespace Zoo
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.AxisVariant2), TypeInfoPropertyName = "AxisVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepImportTargetRepresentationVariant1), TypeInfoPropertyName = "StepImportTargetRepresentationVariant12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepImportTargetRepresentationVariant2), TypeInfoPropertyName = "StepImportTargetRepresentationVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.IgesImportTargetRepresentationVariant1), TypeInfoPropertyName = "IgesImportTargetRepresentationVariant12")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.IgesImportTargetRepresentationVariant2), TypeInfoPropertyName = "IgesImportTargetRepresentationVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant1))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.FbxStorage), TypeInfoPropertyName = "FbxStorage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.TessellationOptions))]
@@ -807,18 +840,20 @@ namespace Zoo
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant3Type), TypeInfoPropertyName = "OutputFormat3dVariant3Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant4))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.Selection), TypeInfoPropertyName = "Selection2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.PlyStorage), TypeInfoPropertyName = "PlyStorage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant4Type), TypeInfoPropertyName = "OutputFormat3dVariant4Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant5))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepPresentation), TypeInfoPropertyName = "StepPresentation2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepSchema), TypeInfoPropertyName = "StepSchema2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.Selection), TypeInfoPropertyName = "Selection2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.PlyStorage), TypeInfoPropertyName = "PlyStorage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant5Type), TypeInfoPropertyName = "OutputFormat3dVariant5Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant6))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StlStorage), TypeInfoPropertyName = "StlStorage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepPresentation), TypeInfoPropertyName = "StepPresentation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StepSchema), TypeInfoPropertyName = "StepSchema2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant6Type), TypeInfoPropertyName = "OutputFormat3dVariant6Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant7))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.StlStorage), TypeInfoPropertyName = "StlStorage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant7Type), TypeInfoPropertyName = "OutputFormat3dVariant7Type2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant8))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.OutputFormat3dVariant8Type), TypeInfoPropertyName = "OutputFormat3dVariant8Type2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.TessellationMode), TypeInfoPropertyName = "TessellationMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.TessellationModeVariant1), TypeInfoPropertyName = "TessellationModeVariant12")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Zoo.TessellationModeVariant2), TypeInfoPropertyName = "TessellationModeVariant22")]

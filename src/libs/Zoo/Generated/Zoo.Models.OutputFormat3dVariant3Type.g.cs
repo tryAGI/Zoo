@@ -11,7 +11,7 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
-        Obj,
+        Iges,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                OutputFormat3dVariant3Type.Obj => "obj",
+                OutputFormat3dVariant3Type.Iges => "iges",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "obj" => OutputFormat3dVariant3Type.Obj,
+                "iges" => OutputFormat3dVariant3Type.Iges,
                 _ => null,
             };
         }

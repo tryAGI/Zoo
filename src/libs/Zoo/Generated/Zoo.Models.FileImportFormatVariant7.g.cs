@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// Siemens NX part format.
+    /// Autodesk Inventor part format.
     /// </summary>
     public enum FileImportFormatVariant7
     {
         /// <summary>
         ///
         /// </summary>
-        Nx,
+        Inventor,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant7.Nx => "nx",
+                FileImportFormatVariant7.Inventor => "inventor",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "nx" => FileImportFormatVariant7.Nx,
+                "inventor" => FileImportFormatVariant7.Inventor,
                 _ => null,
             };
         }

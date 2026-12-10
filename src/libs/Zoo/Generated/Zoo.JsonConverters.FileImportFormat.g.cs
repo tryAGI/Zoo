@@ -181,6 +181,17 @@ namespace Zoo.JsonConverters
                     }
                 }
             }
+            var __score14 = 0;
+            {
+                var __ti = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileImportFormatVariant15), options);
+                if (__ti != null && __ti.Kind == global::System.Text.Json.Serialization.Metadata.JsonTypeInfoKind.Object)
+                {
+                    foreach (var __prop in __ti.Properties)
+                    {
+                        if (__jsonProps.Contains(__prop.Name)) __score14++;
+                    }
+                }
+            }
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
@@ -197,6 +208,7 @@ namespace Zoo.JsonConverters
             if (__score11 > __bestScore) { __bestScore = __score11; __bestIndex = 11; }
             if (__score12 > __bestScore) { __bestScore = __score12; __bestIndex = 12; }
             if (__score13 > __bestScore) { __bestScore = __score13; __bestIndex = 13; }
+            if (__score14 > __bestScore) { __bestScore = __score14; __bestIndex = 14; }
 
             global::Zoo.FileImportFormatVariant1? fileImportFormatVariant1 = default;
             global::Zoo.FileImportFormatVariant2? fileImportFormatVariant2 = default;
@@ -212,6 +224,7 @@ namespace Zoo.JsonConverters
             global::Zoo.FileImportFormatVariant12? fileImportFormatVariant12 = default;
             global::Zoo.FileImportFormatVariant13? fileImportFormatVariant13 = default;
             global::Zoo.FileImportFormatVariant14? fileImportFormatVariant14 = default;
+            global::Zoo.FileImportFormatVariant15? fileImportFormatVariant15 = default;
             if (__bestIndex >= 0)
             {
                 if (__bestIndex == 0)
@@ -507,9 +520,30 @@ namespace Zoo.JsonConverters
                         // Legacy enum converters signal an incompatible JSON token with this exception.
                     }
                 }
+
+                else if (__bestIndex == 14)
+                {
+                    try
+                    {
+
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileImportFormatVariant15), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileImportFormatVariant15> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileImportFormatVariant15).Name}");
+                        fileImportFormatVariant15 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -530,7 +564,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -551,7 +585,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -572,7 +606,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -593,7 +627,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -614,7 +648,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -635,7 +669,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -656,7 +690,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -677,7 +711,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -698,7 +732,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -719,7 +753,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -740,7 +774,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -761,7 +795,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -782,7 +816,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null)
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
             {
                 try
                 {
@@ -790,6 +824,27 @@ namespace Zoo.JsonConverters
                     var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileImportFormatVariant14), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileImportFormatVariant14> ??
                                    throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileImportFormatVariant14).Name}");
                     fileImportFormatVariant14 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (fileImportFormatVariant1 == null && fileImportFormatVariant2 == null && fileImportFormatVariant3 == null && fileImportFormatVariant4 == null && fileImportFormatVariant5 == null && fileImportFormatVariant6 == null && fileImportFormatVariant7 == null && fileImportFormatVariant8 == null && fileImportFormatVariant9 == null && fileImportFormatVariant10 == null && fileImportFormatVariant11 == null && fileImportFormatVariant12 == null && fileImportFormatVariant13 == null && fileImportFormatVariant14 == null && fileImportFormatVariant15 == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileImportFormatVariant15), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileImportFormatVariant15> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileImportFormatVariant15).Name}");
+                    fileImportFormatVariant15 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
                 }
                 catch (global::System.Text.Json.JsonException)
                 {
@@ -830,7 +885,9 @@ namespace Zoo.JsonConverters
 
                 fileImportFormatVariant13,
 
-                fileImportFormatVariant14
+                fileImportFormatVariant14,
+
+                fileImportFormatVariant15
                 );
 
             return __value;
@@ -928,6 +985,12 @@ namespace Zoo.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileImportFormatVariant14), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileImportFormatVariant14> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileImportFormatVariant14).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickFileImportFormatVariant14(), typeInfo);
+            }
+            else if (value.IsFileImportFormatVariant15)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileImportFormatVariant15), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileImportFormatVariant15> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileImportFormatVariant15).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickFileImportFormatVariant15(), typeInfo);
             }
         }
     }

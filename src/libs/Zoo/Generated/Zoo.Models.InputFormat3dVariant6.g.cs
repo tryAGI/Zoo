@@ -4,12 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// Autodesk Inventor part format.
+    /// Initial Graphics Exchange Specification (IGES) format.
     /// </summary>
     public sealed partial class InputFormat3dVariant6
     {
         /// <summary>
-        /// Co-ordinate system of input data.<br/>
+        /// Coordinate system of input data.<br/>
+        /// Defaults to the [KittyCAD coordinate system].<br/>
+        /// [KittyCAD coordinate system]: ../coord/constant.KITTYCAD.html<br/>
         /// Default Value: {"forward":{"axis":"y","direction":"negative"},"up":{"axis":"z","direction":"positive"}}
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("coords")]
@@ -22,6 +24,14 @@ namespace Zoo
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("split_closed_faces")]
         public bool? SplitClosedFaces { get; set; }
+
+        /// <summary>
+        /// What representation should be used for this file after it's imported?<br/>
+        /// Default Value: brep
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("target_representation")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.IgesImportTargetRepresentationJsonConverter))]
+        public global::Zoo.IgesImportTargetRepresentation? TargetRepresentation { get; set; }
 
         /// <summary>
         ///
@@ -40,13 +50,19 @@ namespace Zoo
         /// Initializes a new instance of the <see cref="InputFormat3dVariant6" /> class.
         /// </summary>
         /// <param name="coords">
-        /// Co-ordinate system of input data.<br/>
+        /// Coordinate system of input data.<br/>
+        /// Defaults to the [KittyCAD coordinate system].<br/>
+        /// [KittyCAD coordinate system]: ../coord/constant.KITTYCAD.html<br/>
         /// Default Value: {"forward":{"axis":"y","direction":"negative"},"up":{"axis":"z","direction":"positive"}}
         /// </param>
         /// <param name="splitClosedFaces">
         /// Splits all closed faces into two open faces.<br/>
         /// Defaults to `false` but is implicitly `true` when importing into the engine.<br/>
         /// Default Value: false
+        /// </param>
+        /// <param name="targetRepresentation">
+        /// What representation should be used for this file after it's imported?<br/>
+        /// Default Value: brep
         /// </param>
         /// <param name="type"></param>
 #if NET7_0_OR_GREATER
@@ -55,10 +71,12 @@ namespace Zoo
         public InputFormat3dVariant6(
             global::Zoo.CoordinateSystem? coords,
             bool? splitClosedFaces,
+            global::Zoo.IgesImportTargetRepresentation? targetRepresentation,
             global::Zoo.InputFormat3dVariant6Type type)
         {
             this.Coords = coords;
             this.SplitClosedFaces = splitClosedFaces;
+            this.TargetRepresentation = targetRepresentation;
             this.Type = type;
         }
 

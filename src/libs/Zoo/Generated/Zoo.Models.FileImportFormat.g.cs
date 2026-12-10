@@ -195,7 +195,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant5' but the value was {ToString()}.");
 
         /// <summary>
-        /// Autodesk Inventor part format.
+        /// The IGES file format. &lt;https://en.wikipedia.org/wiki/IGES&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant6? FileImportFormatVariant6 { get; init; }
@@ -232,7 +232,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant6' but the value was {ToString()}.");
 
         /// <summary>
-        /// Siemens NX part format.
+        /// Autodesk Inventor part format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant7? FileImportFormatVariant7 { get; init; }
@@ -269,7 +269,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant7' but the value was {ToString()}.");
 
         /// <summary>
-        /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
+        /// Siemens NX part format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant8? FileImportFormatVariant8 { get; init; }
@@ -306,7 +306,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant8' but the value was {ToString()}.");
 
         /// <summary>
-        /// Parasolid part format.
+        /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant9? FileImportFormatVariant9 { get; init; }
@@ -343,7 +343,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant9' but the value was {ToString()}.");
 
         /// <summary>
-        /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
+        /// Parasolid part format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant10? FileImportFormatVariant10 { get; init; }
@@ -380,7 +380,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant10' but the value was {ToString()}.");
 
         /// <summary>
-        /// SolidWorks part (SLDPRT) format.
+        /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant11? FileImportFormatVariant11 { get; init; }
@@ -417,7 +417,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant11' but the value was {ToString()}.");
 
         /// <summary>
-        /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
+        /// SolidWorks part (SLDPRT) format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant12? FileImportFormatVariant12 { get; init; }
@@ -454,7 +454,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant12' but the value was {ToString()}.");
 
         /// <summary>
-        /// The STL file format. &lt;https://en.wikipedia.org/wiki/STL_(file_format)&gt;
+        /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant13? FileImportFormatVariant13 { get; init; }
@@ -491,7 +491,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant13' but the value was {ToString()}.");
 
         /// <summary>
-        /// The 3DM file format. &lt;https://deepwiki.com/mcneel/rhino3dm/6.1-3dm-file-format&gt;
+        /// The STL file format. &lt;https://en.wikipedia.org/wiki/STL_(file_format)&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileImportFormatVariant14? FileImportFormatVariant14 { get; init; }
@@ -526,6 +526,43 @@ namespace Zoo
         public global::Zoo.FileImportFormatVariant14 PickFileImportFormatVariant14() => FileImportFormatVariant14 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant14' but the value was {ToString()}.");
+
+        /// <summary>
+        /// The 3DM file format. &lt;https://deepwiki.com/mcneel/rhino3dm/6.1-3dm-file-format&gt;
+        /// </summary>
+#if NET6_0_OR_GREATER
+        public global::Zoo.FileImportFormatVariant15? FileImportFormatVariant15 { get; init; }
+#else
+        public global::Zoo.FileImportFormatVariant15? FileImportFormatVariant15 { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(FileImportFormatVariant15))]
+#endif
+        public bool IsFileImportFormatVariant15 => FileImportFormatVariant15 != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickFileImportFormatVariant15(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Zoo.FileImportFormatVariant15? value)
+        {
+            value = FileImportFormatVariant15;
+            return IsFileImportFormatVariant15;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.FileImportFormatVariant15 PickFileImportFormatVariant15() => FileImportFormatVariant15 is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'FileImportFormatVariant15' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
@@ -851,6 +888,29 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator FileImportFormat(global::Zoo.FileImportFormatVariant15 value) => new FileImportFormat((global::Zoo.FileImportFormatVariant15?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Zoo.FileImportFormatVariant15?(FileImportFormat @this) => @this.FileImportFormatVariant15;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public FileImportFormat(global::Zoo.FileImportFormatVariant15? value)
+        {
+            FileImportFormatVariant15 = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static FileImportFormat FromFileImportFormatVariant15(global::Zoo.FileImportFormatVariant15? value) => new FileImportFormat(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public FileImportFormat(
             global::Zoo.FileImportFormatVariant1? fileImportFormatVariant1,
             global::Zoo.FileImportFormatVariant2? fileImportFormatVariant2,
@@ -865,7 +925,8 @@ namespace Zoo
             global::Zoo.FileImportFormatVariant11? fileImportFormatVariant11,
             global::Zoo.FileImportFormatVariant12? fileImportFormatVariant12,
             global::Zoo.FileImportFormatVariant13? fileImportFormatVariant13,
-            global::Zoo.FileImportFormatVariant14? fileImportFormatVariant14
+            global::Zoo.FileImportFormatVariant14? fileImportFormatVariant14,
+            global::Zoo.FileImportFormatVariant15? fileImportFormatVariant15
             )
         {
             FileImportFormatVariant1 = fileImportFormatVariant1;
@@ -882,12 +943,14 @@ namespace Zoo
             FileImportFormatVariant12 = fileImportFormatVariant12;
             FileImportFormatVariant13 = fileImportFormatVariant13;
             FileImportFormatVariant14 = fileImportFormatVariant14;
+            FileImportFormatVariant15 = fileImportFormatVariant15;
         }
 
         /// <summary>
         ///
         /// </summary>
         public object? Object =>
+            FileImportFormatVariant15 as object ??
             FileImportFormatVariant14 as object ??
             FileImportFormatVariant13 as object ??
             FileImportFormatVariant12 as object ??
@@ -921,7 +984,8 @@ namespace Zoo
             FileImportFormatVariant11?.ToValueString() ??
             FileImportFormatVariant12?.ToValueString() ??
             FileImportFormatVariant13?.ToValueString() ??
-            FileImportFormatVariant14?.ToValueString()
+            FileImportFormatVariant14?.ToValueString() ??
+            FileImportFormatVariant15?.ToValueString()
             ;
 
         /// <summary>
@@ -929,7 +993,7 @@ namespace Zoo
         /// </summary>
         public bool Validate()
         {
-            return IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && IsFileImportFormatVariant14;
+            return IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && IsFileImportFormatVariant14 && !IsFileImportFormatVariant15 || !IsFileImportFormatVariant1 && !IsFileImportFormatVariant2 && !IsFileImportFormatVariant3 && !IsFileImportFormatVariant4 && !IsFileImportFormatVariant5 && !IsFileImportFormatVariant6 && !IsFileImportFormatVariant7 && !IsFileImportFormatVariant8 && !IsFileImportFormatVariant9 && !IsFileImportFormatVariant10 && !IsFileImportFormatVariant11 && !IsFileImportFormatVariant12 && !IsFileImportFormatVariant13 && !IsFileImportFormatVariant14 && IsFileImportFormatVariant15;
         }
 
         /// <summary>
@@ -950,6 +1014,7 @@ namespace Zoo
             global::System.Func<global::Zoo.FileImportFormatVariant12?, TResult>? fileImportFormatVariant12 = null,
             global::System.Func<global::Zoo.FileImportFormatVariant13?, TResult>? fileImportFormatVariant13 = null,
             global::System.Func<global::Zoo.FileImportFormatVariant14?, TResult>? fileImportFormatVariant14 = null,
+            global::System.Func<global::Zoo.FileImportFormatVariant15?, TResult>? fileImportFormatVariant15 = null,
             bool validate = true)
         {
             if (validate)
@@ -1013,6 +1078,10 @@ namespace Zoo
             {
                 return fileImportFormatVariant14(__value13);
             }
+            else if (FileImportFormatVariant15 is { } __value14 && fileImportFormatVariant15 != null)
+            {
+                return fileImportFormatVariant15(__value14);
+            }
 
             return default(TResult);
         }
@@ -1048,6 +1117,8 @@ namespace Zoo
             global::System.Action<global::Zoo.FileImportFormatVariant13?>? fileImportFormatVariant13 = null,
 
             global::System.Action<global::Zoo.FileImportFormatVariant14?>? fileImportFormatVariant14 = null,
+
+            global::System.Action<global::Zoo.FileImportFormatVariant15?>? fileImportFormatVariant15 = null,
             bool validate = true)
         {
             if (validate)
@@ -1110,6 +1181,10 @@ namespace Zoo
             else if (FileImportFormatVariant14 is { } __value13)
             {
                 fileImportFormatVariant14?.Invoke(__value13);
+            }
+            else if (FileImportFormatVariant15 is { } __value14)
+            {
+                fileImportFormatVariant15?.Invoke(__value14);
             }
         }
 
@@ -1131,6 +1206,7 @@ namespace Zoo
             global::System.Action<global::Zoo.FileImportFormatVariant12?>? fileImportFormatVariant12 = null,
             global::System.Action<global::Zoo.FileImportFormatVariant13?>? fileImportFormatVariant13 = null,
             global::System.Action<global::Zoo.FileImportFormatVariant14?>? fileImportFormatVariant14 = null,
+            global::System.Action<global::Zoo.FileImportFormatVariant15?>? fileImportFormatVariant15 = null,
             bool validate = true)
         {
             if (validate)
@@ -1193,6 +1269,10 @@ namespace Zoo
             else if (FileImportFormatVariant14 is { } __value13)
             {
                 fileImportFormatVariant14?.Invoke(__value13);
+            }
+            else if (FileImportFormatVariant15 is { } __value14)
+            {
+                fileImportFormatVariant15?.Invoke(__value14);
             }
         }
 
@@ -1231,6 +1311,8 @@ namespace Zoo
                 typeof(global::Zoo.FileImportFormatVariant13),
                 FileImportFormatVariant14,
                 typeof(global::Zoo.FileImportFormatVariant14),
+                FileImportFormatVariant15,
+                typeof(global::Zoo.FileImportFormatVariant15),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -1260,7 +1342,8 @@ namespace Zoo
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.FileImportFormatVariant11?>.Default.Equals(FileImportFormatVariant11, other.FileImportFormatVariant11) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.FileImportFormatVariant12?>.Default.Equals(FileImportFormatVariant12, other.FileImportFormatVariant12) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.FileImportFormatVariant13?>.Default.Equals(FileImportFormatVariant13, other.FileImportFormatVariant13) &&
-                global::System.Collections.Generic.EqualityComparer<global::Zoo.FileImportFormatVariant14?>.Default.Equals(FileImportFormatVariant14, other.FileImportFormatVariant14)
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.FileImportFormatVariant14?>.Default.Equals(FileImportFormatVariant14, other.FileImportFormatVariant14) &&
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.FileImportFormatVariant15?>.Default.Equals(FileImportFormatVariant15, other.FileImportFormatVariant15)
                 ;
         }
 

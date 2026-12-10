@@ -115,6 +115,17 @@ namespace Zoo.JsonConverters
                     }
                 }
             }
+            var __score8 = 0;
+            {
+                var __ti = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileExportFormatVariant9), options);
+                if (__ti != null && __ti.Kind == global::System.Text.Json.Serialization.Metadata.JsonTypeInfoKind.Object)
+                {
+                    foreach (var __prop in __ti.Properties)
+                    {
+                        if (__jsonProps.Contains(__prop.Name)) __score8++;
+                    }
+                }
+            }
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
@@ -125,6 +136,7 @@ namespace Zoo.JsonConverters
             if (__score5 > __bestScore) { __bestScore = __score5; __bestIndex = 5; }
             if (__score6 > __bestScore) { __bestScore = __score6; __bestIndex = 6; }
             if (__score7 > __bestScore) { __bestScore = __score7; __bestIndex = 7; }
+            if (__score8 > __bestScore) { __bestScore = __score8; __bestIndex = 8; }
 
             global::Zoo.FileExportFormatVariant1? fileExportFormatVariant1 = default;
             global::Zoo.FileExportFormatVariant2? fileExportFormatVariant2 = default;
@@ -134,6 +146,7 @@ namespace Zoo.JsonConverters
             global::Zoo.FileExportFormatVariant6? fileExportFormatVariant6 = default;
             global::Zoo.FileExportFormatVariant7? fileExportFormatVariant7 = default;
             global::Zoo.FileExportFormatVariant8? fileExportFormatVariant8 = default;
+            global::Zoo.FileExportFormatVariant9? fileExportFormatVariant9 = default;
             if (__bestIndex >= 0)
             {
                 if (__bestIndex == 0)
@@ -303,9 +316,30 @@ namespace Zoo.JsonConverters
                         // Legacy enum converters signal an incompatible JSON token with this exception.
                     }
                 }
+
+                else if (__bestIndex == 8)
+                {
+                    try
+                    {
+
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileExportFormatVariant9), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileExportFormatVariant9> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileExportFormatVariant9).Name}");
+                        fileExportFormatVariant9 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -326,7 +360,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -347,7 +381,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -368,7 +402,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -389,7 +423,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -410,7 +444,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -431,7 +465,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -452,7 +486,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null)
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
             {
                 try
                 {
@@ -460,6 +494,27 @@ namespace Zoo.JsonConverters
                     var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileExportFormatVariant8), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileExportFormatVariant8> ??
                                    throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileExportFormatVariant8).Name}");
                     fileExportFormatVariant8 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (fileExportFormatVariant1 == null && fileExportFormatVariant2 == null && fileExportFormatVariant3 == null && fileExportFormatVariant4 == null && fileExportFormatVariant5 == null && fileExportFormatVariant6 == null && fileExportFormatVariant7 == null && fileExportFormatVariant8 == null && fileExportFormatVariant9 == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileExportFormatVariant9), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileExportFormatVariant9> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileExportFormatVariant9).Name}");
+                    fileExportFormatVariant9 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
                 }
                 catch (global::System.Text.Json.JsonException)
                 {
@@ -488,7 +543,9 @@ namespace Zoo.JsonConverters
 
                 fileExportFormatVariant7,
 
-                fileExportFormatVariant8
+                fileExportFormatVariant8,
+
+                fileExportFormatVariant9
                 );
 
             return __value;
@@ -550,6 +607,12 @@ namespace Zoo.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileExportFormatVariant8), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileExportFormatVariant8> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileExportFormatVariant8).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickFileExportFormatVariant8(), typeInfo);
+            }
+            else if (value.IsFileExportFormatVariant9)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.FileExportFormatVariant9), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.FileExportFormatVariant9> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.FileExportFormatVariant9).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickFileExportFormatVariant9(), typeInfo);
             }
         }
     }

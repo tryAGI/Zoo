@@ -195,7 +195,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant5' but the value was {ToString()}.");
 
         /// <summary>
-        /// Autodesk Inventor part format.
+        /// Initial Graphics Exchange Specification (IGES) format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant6? InputFormat3dVariant6 { get; init; }
@@ -232,7 +232,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant6' but the value was {ToString()}.");
 
         /// <summary>
-        /// Siemens NX part format.
+        /// Autodesk Inventor part format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant7? InputFormat3dVariant7 { get; init; }
@@ -269,7 +269,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant7' but the value was {ToString()}.");
 
         /// <summary>
-        /// Wavefront OBJ format.
+        /// Siemens NX part format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant8? InputFormat3dVariant8 { get; init; }
@@ -306,7 +306,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant8' but the value was {ToString()}.");
 
         /// <summary>
-        /// Parasolid part format.
+        /// Wavefront OBJ format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant9? InputFormat3dVariant9 { get; init; }
@@ -343,7 +343,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant9' but the value was {ToString()}.");
 
         /// <summary>
-        /// The PLY Polygon File Format.
+        /// Parasolid part format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant10? InputFormat3dVariant10 { get; init; }
@@ -380,7 +380,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant10' but the value was {ToString()}.");
 
         /// <summary>
-        /// SolidWorks part (SLDPRT) format.
+        /// The PLY Polygon File Format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant11? InputFormat3dVariant11 { get; init; }
@@ -417,7 +417,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant11' but the value was {ToString()}.");
 
         /// <summary>
-        /// ISO 10303-21 (STEP) format.
+        /// SolidWorks part (SLDPRT) format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant12? InputFormat3dVariant12 { get; init; }
@@ -454,7 +454,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant12' but the value was {ToString()}.");
 
         /// <summary>
-        /// *ST**ereo**L**ithography format.
+        /// ISO 10303-21 (STEP) format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant13? InputFormat3dVariant13 { get; init; }
@@ -491,7 +491,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant13' but the value was {ToString()}.");
 
         /// <summary>
-        /// Rhino (3dm) file format
+        /// *ST**ereo**L**ithography format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.InputFormat3dVariant14? InputFormat3dVariant14 { get; init; }
@@ -526,6 +526,43 @@ namespace Zoo
         public global::Zoo.InputFormat3dVariant14 PickInputFormat3dVariant14() => InputFormat3dVariant14 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant14' but the value was {ToString()}.");
+
+        /// <summary>
+        /// Rhino (3dm) file format
+        /// </summary>
+#if NET6_0_OR_GREATER
+        public global::Zoo.InputFormat3dVariant15? InputFormat3dVariant15 { get; init; }
+#else
+        public global::Zoo.InputFormat3dVariant15? InputFormat3dVariant15 { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(InputFormat3dVariant15))]
+#endif
+        public bool IsInputFormat3dVariant15 => InputFormat3dVariant15 != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickInputFormat3dVariant15(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Zoo.InputFormat3dVariant15? value)
+        {
+            value = InputFormat3dVariant15;
+            return IsInputFormat3dVariant15;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.InputFormat3dVariant15 PickInputFormat3dVariant15() => InputFormat3dVariant15 is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'InputFormat3dVariant15' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
@@ -851,6 +888,29 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator InputFormat3d(global::Zoo.InputFormat3dVariant15 value) => new InputFormat3d((global::Zoo.InputFormat3dVariant15?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Zoo.InputFormat3dVariant15?(InputFormat3d @this) => @this.InputFormat3dVariant15;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public InputFormat3d(global::Zoo.InputFormat3dVariant15? value)
+        {
+            InputFormat3dVariant15 = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static InputFormat3d FromInputFormat3dVariant15(global::Zoo.InputFormat3dVariant15? value) => new InputFormat3d(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public InputFormat3d(
             global::Zoo.InputFormat3dVariant1? inputFormat3dVariant1,
             global::Zoo.InputFormat3dVariant2? inputFormat3dVariant2,
@@ -865,7 +925,8 @@ namespace Zoo
             global::Zoo.InputFormat3dVariant11? inputFormat3dVariant11,
             global::Zoo.InputFormat3dVariant12? inputFormat3dVariant12,
             global::Zoo.InputFormat3dVariant13? inputFormat3dVariant13,
-            global::Zoo.InputFormat3dVariant14? inputFormat3dVariant14
+            global::Zoo.InputFormat3dVariant14? inputFormat3dVariant14,
+            global::Zoo.InputFormat3dVariant15? inputFormat3dVariant15
             )
         {
             InputFormat3dVariant1 = inputFormat3dVariant1;
@@ -882,12 +943,14 @@ namespace Zoo
             InputFormat3dVariant12 = inputFormat3dVariant12;
             InputFormat3dVariant13 = inputFormat3dVariant13;
             InputFormat3dVariant14 = inputFormat3dVariant14;
+            InputFormat3dVariant15 = inputFormat3dVariant15;
         }
 
         /// <summary>
         ///
         /// </summary>
         public object? Object =>
+            InputFormat3dVariant15 as object ??
             InputFormat3dVariant14 as object ??
             InputFormat3dVariant13 as object ??
             InputFormat3dVariant12 as object ??
@@ -921,7 +984,8 @@ namespace Zoo
             InputFormat3dVariant11?.ToString() ??
             InputFormat3dVariant12?.ToString() ??
             InputFormat3dVariant13?.ToString() ??
-            InputFormat3dVariant14?.ToString()
+            InputFormat3dVariant14?.ToString() ??
+            InputFormat3dVariant15?.ToString()
             ;
 
         /// <summary>
@@ -929,7 +993,7 @@ namespace Zoo
         /// </summary>
         public bool Validate()
         {
-            return IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && IsInputFormat3dVariant14;
+            return IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && IsInputFormat3dVariant14 && !IsInputFormat3dVariant15 || !IsInputFormat3dVariant1 && !IsInputFormat3dVariant2 && !IsInputFormat3dVariant3 && !IsInputFormat3dVariant4 && !IsInputFormat3dVariant5 && !IsInputFormat3dVariant6 && !IsInputFormat3dVariant7 && !IsInputFormat3dVariant8 && !IsInputFormat3dVariant9 && !IsInputFormat3dVariant10 && !IsInputFormat3dVariant11 && !IsInputFormat3dVariant12 && !IsInputFormat3dVariant13 && !IsInputFormat3dVariant14 && IsInputFormat3dVariant15;
         }
 
         /// <summary>
@@ -950,6 +1014,7 @@ namespace Zoo
             global::System.Func<global::Zoo.InputFormat3dVariant12, TResult>? inputFormat3dVariant12 = null,
             global::System.Func<global::Zoo.InputFormat3dVariant13, TResult>? inputFormat3dVariant13 = null,
             global::System.Func<global::Zoo.InputFormat3dVariant14, TResult>? inputFormat3dVariant14 = null,
+            global::System.Func<global::Zoo.InputFormat3dVariant15, TResult>? inputFormat3dVariant15 = null,
             bool validate = true)
         {
             if (validate)
@@ -1013,6 +1078,10 @@ namespace Zoo
             {
                 return inputFormat3dVariant14(__value13);
             }
+            else if (InputFormat3dVariant15 is { } __value14 && inputFormat3dVariant15 != null)
+            {
+                return inputFormat3dVariant15(__value14);
+            }
 
             return default(TResult);
         }
@@ -1048,6 +1117,8 @@ namespace Zoo
             global::System.Action<global::Zoo.InputFormat3dVariant13>? inputFormat3dVariant13 = null,
 
             global::System.Action<global::Zoo.InputFormat3dVariant14>? inputFormat3dVariant14 = null,
+
+            global::System.Action<global::Zoo.InputFormat3dVariant15>? inputFormat3dVariant15 = null,
             bool validate = true)
         {
             if (validate)
@@ -1110,6 +1181,10 @@ namespace Zoo
             else if (InputFormat3dVariant14 is { } __value13)
             {
                 inputFormat3dVariant14?.Invoke(__value13);
+            }
+            else if (InputFormat3dVariant15 is { } __value14)
+            {
+                inputFormat3dVariant15?.Invoke(__value14);
             }
         }
 
@@ -1131,6 +1206,7 @@ namespace Zoo
             global::System.Action<global::Zoo.InputFormat3dVariant12>? inputFormat3dVariant12 = null,
             global::System.Action<global::Zoo.InputFormat3dVariant13>? inputFormat3dVariant13 = null,
             global::System.Action<global::Zoo.InputFormat3dVariant14>? inputFormat3dVariant14 = null,
+            global::System.Action<global::Zoo.InputFormat3dVariant15>? inputFormat3dVariant15 = null,
             bool validate = true)
         {
             if (validate)
@@ -1193,6 +1269,10 @@ namespace Zoo
             else if (InputFormat3dVariant14 is { } __value13)
             {
                 inputFormat3dVariant14?.Invoke(__value13);
+            }
+            else if (InputFormat3dVariant15 is { } __value14)
+            {
+                inputFormat3dVariant15?.Invoke(__value14);
             }
         }
 
@@ -1231,6 +1311,8 @@ namespace Zoo
                 typeof(global::Zoo.InputFormat3dVariant13),
                 InputFormat3dVariant14,
                 typeof(global::Zoo.InputFormat3dVariant14),
+                InputFormat3dVariant15,
+                typeof(global::Zoo.InputFormat3dVariant15),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -1260,7 +1342,8 @@ namespace Zoo
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.InputFormat3dVariant11?>.Default.Equals(InputFormat3dVariant11, other.InputFormat3dVariant11) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.InputFormat3dVariant12?>.Default.Equals(InputFormat3dVariant12, other.InputFormat3dVariant12) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.InputFormat3dVariant13?>.Default.Equals(InputFormat3dVariant13, other.InputFormat3dVariant13) &&
-                global::System.Collections.Generic.EqualityComparer<global::Zoo.InputFormat3dVariant14?>.Default.Equals(InputFormat3dVariant14, other.InputFormat3dVariant14)
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.InputFormat3dVariant14?>.Default.Equals(InputFormat3dVariant14, other.InputFormat3dVariant14) &&
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.InputFormat3dVariant15?>.Default.Equals(InputFormat3dVariant15, other.InputFormat3dVariant15)
                 ;
         }
 

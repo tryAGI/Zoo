@@ -4,7 +4,7 @@
 namespace Zoo
 {
     /// <summary>
-    /// Siemens NX part format.
+    /// Autodesk Inventor part format.
     /// </summary>
     public sealed partial class InputFormat3dVariant7
     {

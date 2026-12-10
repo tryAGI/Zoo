@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// SolidWorks part (SLDPRT) format.
+    /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
     /// </summary>
     public enum FileImportFormatVariant11
     {
         /// <summary>
         ///
         /// </summary>
-        Sldprt,
+        Ply,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant11.Sldprt => "sldprt",
+                FileImportFormatVariant11.Ply => "ply",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "sldprt" => FileImportFormatVariant11.Sldprt,
+                "ply" => FileImportFormatVariant11.Ply,
                 _ => null,
             };
         }
