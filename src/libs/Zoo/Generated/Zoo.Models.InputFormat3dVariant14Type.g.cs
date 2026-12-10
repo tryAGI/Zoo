@@ -11,7 +11,7 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
-        Rhino,
+        Stl,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                InputFormat3dVariant14Type.Rhino => "rhino",
+                InputFormat3dVariant14Type.Stl => "stl",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "rhino" => InputFormat3dVariant14Type.Rhino,
+                "stl" => InputFormat3dVariant14Type.Stl,
                 _ => null,
             };
         }

@@ -4,7 +4,7 @@
 namespace Zoo
 {
     /// <summary>
-    /// The PLY Polygon File Format.
+    /// Wavefront OBJ format.
     /// </summary>
     public sealed partial class OutputFormat3dVariant4
     {
@@ -16,22 +16,6 @@ namespace Zoo
         [global::System.Text.Json.Serialization.JsonPropertyName("coords")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::Zoo.CoordinateSystem Coords { get; set; }
-
-        /// <summary>
-        /// Export selection.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("selection")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.SelectionJsonConverter))]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Zoo.Selection Selection { get; set; }
-
-        /// <summary>
-        /// The storage for the output PLY file.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("storage")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.PlyStorageJsonConverter))]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Zoo.PlyStorage Storage { get; set; }
 
         /// <summary>
         /// Settings used when generating a mesh from CAD surfaces.
@@ -69,12 +53,6 @@ namespace Zoo
         /// Defaults to the [KittyCAD co-ordinate system].<br/>
         /// [KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html
         /// </param>
-        /// <param name="selection">
-        /// Export selection.
-        /// </param>
-        /// <param name="storage">
-        /// The storage for the output PLY file.
-        /// </param>
         /// <param name="units">
         /// Export length unit.<br/>
         /// Defaults to millimeters.
@@ -88,15 +66,11 @@ namespace Zoo
 #endif
         public OutputFormat3dVariant4(
             global::Zoo.CoordinateSystem coords,
-            global::Zoo.Selection selection,
-            global::Zoo.PlyStorage storage,
             global::Zoo.UnitLength units,
             global::Zoo.TessellationOptions? tessellation,
             global::Zoo.OutputFormat3dVariant4Type type)
         {
             this.Coords = coords ?? throw new global::System.ArgumentNullException(nameof(coords));
-            this.Selection = selection;
-            this.Storage = storage;
             this.Tessellation = tessellation;
             this.Type = type;
             this.Units = units;

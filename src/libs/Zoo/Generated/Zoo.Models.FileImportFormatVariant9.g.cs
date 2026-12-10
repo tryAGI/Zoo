@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// Parasolid part format.
+    /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
     /// </summary>
     public enum FileImportFormatVariant9
     {
         /// <summary>
-        ///
+        /// //en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
         /// </summary>
-        Parasolid,
+        Obj,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant9.Parasolid => "parasolid",
+                FileImportFormatVariant9.Obj => "obj",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "parasolid" => FileImportFormatVariant9.Parasolid,
+                "obj" => FileImportFormatVariant9.Obj,
                 _ => null,
             };
         }

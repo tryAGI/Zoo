@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The STL file format. &lt;https://en.wikipedia.org/wiki/STL_(file_format)&gt;
+    /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
     /// </summary>
     public enum FileImportFormatVariant13
     {
         /// <summary>
         ///
         /// </summary>
-        Stl,
+        Step,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant13.Stl => "stl",
+                FileImportFormatVariant13.Step => "step",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "stl" => FileImportFormatVariant13.Stl,
+                "step" => FileImportFormatVariant13.Step,
                 _ => null,
             };
         }

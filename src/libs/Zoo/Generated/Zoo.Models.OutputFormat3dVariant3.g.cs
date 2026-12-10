@@ -4,24 +4,18 @@
 namespace Zoo
 {
     /// <summary>
-    /// Wavefront OBJ format.
+    /// Initial Graphics Exchange Specification (IGES) format.
     /// </summary>
     public sealed partial class OutputFormat3dVariant3
     {
         /// <summary>
-        /// Co-ordinate system of output data.<br/>
-        /// Defaults to the [KittyCAD co-ordinate system].<br/>
-        /// [KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html
+        /// Coordinate system of output data.<br/>
+        /// Defaults to the [KittyCAD coordinate system].<br/>
+        /// [KittyCAD coordinate system]: ../coord/constant.KITTYCAD.html<br/>
+        /// Default Value: {"forward":{"axis":"y","direction":"negative"},"up":{"axis":"z","direction":"positive"}}
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("coords")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Zoo.CoordinateSystem Coords { get; set; }
-
-        /// <summary>
-        /// Settings used when generating a mesh from CAD surfaces.
-        /// </summary>
-        [global::System.Text.Json.Serialization.JsonPropertyName("tessellation")]
-        public global::Zoo.TessellationOptions? Tessellation { get; set; }
+        public global::Zoo.CoordinateSystem? Coords { get; set; }
 
         /// <summary>
         ///
@@ -32,12 +26,12 @@ namespace Zoo
 
         /// <summary>
         /// Export length unit.<br/>
-        /// Defaults to millimeters.
+        /// Defaults to meters.<br/>
+        /// Default Value: m
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("units")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.UnitLengthJsonConverter))]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Zoo.UnitLength Units { get; set; }
+        public global::Zoo.UnitLength? Units { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -49,29 +43,26 @@ namespace Zoo
         /// Initializes a new instance of the <see cref="OutputFormat3dVariant3" /> class.
         /// </summary>
         /// <param name="coords">
-        /// Co-ordinate system of output data.<br/>
-        /// Defaults to the [KittyCAD co-ordinate system].<br/>
-        /// [KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html
-        /// </param>
-        /// <param name="units">
-        /// Export length unit.<br/>
-        /// Defaults to millimeters.
-        /// </param>
-        /// <param name="tessellation">
-        /// Settings used when generating a mesh from CAD surfaces.
+        /// Coordinate system of output data.<br/>
+        /// Defaults to the [KittyCAD coordinate system].<br/>
+        /// [KittyCAD coordinate system]: ../coord/constant.KITTYCAD.html<br/>
+        /// Default Value: {"forward":{"axis":"y","direction":"negative"},"up":{"axis":"z","direction":"positive"}}
         /// </param>
         /// <param name="type"></param>
+        /// <param name="units">
+        /// Export length unit.<br/>
+        /// Defaults to meters.<br/>
+        /// Default Value: m
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public OutputFormat3dVariant3(
-            global::Zoo.CoordinateSystem coords,
-            global::Zoo.UnitLength units,
-            global::Zoo.TessellationOptions? tessellation,
-            global::Zoo.OutputFormat3dVariant3Type type)
+            global::Zoo.CoordinateSystem? coords,
+            global::Zoo.OutputFormat3dVariant3Type type,
+            global::Zoo.UnitLength? units)
         {
-            this.Coords = coords ?? throw new global::System.ArgumentNullException(nameof(coords));
-            this.Tessellation = tessellation;
+            this.Coords = coords;
             this.Type = type;
             this.Units = units;
         }

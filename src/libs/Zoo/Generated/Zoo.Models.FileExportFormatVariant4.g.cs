@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
+    /// The IGES file format. &lt;https://en.wikipedia.org/wiki/IGES&gt;
     /// </summary>
     public enum FileExportFormatVariant4
     {
         /// <summary>
-        /// //en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
+        ///
         /// </summary>
-        Obj,
+        Iges,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileExportFormatVariant4.Obj => "obj",
+                FileExportFormatVariant4.Iges => "iges",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "obj" => FileExportFormatVariant4.Obj,
+                "iges" => FileExportFormatVariant4.Iges,
                 _ => null,
             };
         }

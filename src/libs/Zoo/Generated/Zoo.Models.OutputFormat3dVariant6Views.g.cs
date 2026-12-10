@@ -6,7 +6,7 @@ namespace Zoo
     /// <summary>
     /// Named views in the scene.
     /// </summary>
-    public sealed partial class OutputFormat3dVariant5Views
+    public sealed partial class OutputFormat3dVariant6Views
     {
 
         /// <summary>

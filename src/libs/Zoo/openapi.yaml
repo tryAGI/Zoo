@@ -1020,6 +1020,13 @@
             "type": "string"
           },
           {
+            "description": "The IGES file format. <https://en.wikipedia.org/wiki/IGES>",
+            "enum": [
+              "iges"
+            ],
+            "type": "string"
+          },
+          {
             "description": "The OBJ file format. <https://en.wikipedia.org/wiki/Wavefront_.obj_file> It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.",
             "enum": [
               "obj"
@@ -2297,6 +2304,13 @@
             "type": "string"
           },
           {
+            "description": "The IGES file format. <https://en.wikipedia.org/wiki/IGES>",
+            "enum": [
+              "iges"
+            ],
+            "type": "string"
+          },
+          {
             "description": "Autodesk Inventor part format.",
             "enum": [
               "inventor"
@@ -2786,6 +2800,53 @@
             "type": "object"
           },
           {
+            "description": "Initial Graphics Exchange Specification (IGES) format.",
+            "properties": {
+              "coords": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/CoordinateSystem"
+                  }
+                ],
+                "default": {
+                  "forward": {
+                    "axis": "y",
+                    "direction": "negative"
+                  },
+                  "up": {
+                    "axis": "z",
+                    "direction": "positive"
+                  }
+                },
+                "description": "Coordinate system of input data.\n\nDefaults to the [KittyCAD coordinate system].\n\n[KittyCAD coordinate system]: ../coord/constant.KITTYCAD.html"
+              },
+              "split_closed_faces": {
+                "default": false,
+                "description": "Splits all closed faces into two open faces.\n\nDefaults to `false` but is implicitly `true` when importing into the engine.",
+                "type": "boolean"
+              },
+              "target_representation": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/IgesImportTargetRepresentation"
+                  }
+                ],
+                "default": "brep",
+                "description": "What representation should be used for this file after it's imported?"
+              },
+              "type": {
+                "enum": [
+                  "iges"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "type"
+            ],
+            "type": "object"
+          },
+          {
             "description": "Autodesk Inventor part format.",
             "properties": {
               "coords": {
@@ -3227,6 +3288,25 @@
           }
         ]
       },
+      "IgesImportTargetRepresentation": {
+        "description": "After importing, how should this model's data be represented?",
+        "oneOf": [
+          {
+            "description": "Mesh of 2D geometry",
+            "enum": [
+              "mesh"
+            ],
+            "type": "string"
+          },
+          {
+            "description": "Boundary representation",
+            "enum": [
+              "brep"
+            ],
+            "type": "string"
+          }
+        ]
+      },
       "OutputFormat3d": {
         "description": "Output 3D format specifier.",
         "oneOf": [
@@ -3326,6 +3406,48 @@
                 },
                 "description": "Named views in the scene.",
                 "type": "object"
+              }
+            },
+            "required": [
+              "type"
+            ],
+            "type": "object"
+          },
+          {
+            "description": "Initial Graphics Exchange Specification (IGES) format.",
+            "properties": {
+              "coords": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/CoordinateSystem"
+                  }
+                ],
+                "default": {
+                  "forward": {
+                    "axis": "y",
+                    "direction": "negative"
+                  },
+                  "up": {
+                    "axis": "z",
+                    "direction": "positive"
+                  }
+                },
+                "description": "Coordinate system of output data.\n\nDefaults to the [KittyCAD coordinate system].\n\n[KittyCAD coordinate system]: ../coord/constant.KITTYCAD.html"
+              },
+              "type": {
+                "enum": [
+                  "iges"
+                ],
+                "type": "string"
+              },
+              "units": {
+                "allOf": [
+                  {
+                    "$ref": "#/components/schemas/UnitLength"
+                  }
+                ],
+                "default": "m",
+                "description": "Export length unit.\n\nDefaults to meters."
               }
             },
             "required": [

@@ -46,6 +46,7 @@ namespace Zoo.JsonConverters
             var __score5 = 0;
             if (__jsonProps.Contains("coords")) __score5++;
             if (__jsonProps.Contains("split_closed_faces")) __score5++;
+            if (__jsonProps.Contains("target_representation")) __score5++;
             if (__jsonProps.Contains("type")) __score5++;
             var __score6 = 0;
             if (__jsonProps.Contains("coords")) __score6++;
@@ -53,33 +54,37 @@ namespace Zoo.JsonConverters
             if (__jsonProps.Contains("type")) __score6++;
             var __score7 = 0;
             if (__jsonProps.Contains("coords")) __score7++;
+            if (__jsonProps.Contains("split_closed_faces")) __score7++;
             if (__jsonProps.Contains("type")) __score7++;
-            if (__jsonProps.Contains("units")) __score7++;
             var __score8 = 0;
             if (__jsonProps.Contains("coords")) __score8++;
-            if (__jsonProps.Contains("split_closed_faces")) __score8++;
             if (__jsonProps.Contains("type")) __score8++;
+            if (__jsonProps.Contains("units")) __score8++;
             var __score9 = 0;
             if (__jsonProps.Contains("coords")) __score9++;
+            if (__jsonProps.Contains("split_closed_faces")) __score9++;
             if (__jsonProps.Contains("type")) __score9++;
-            if (__jsonProps.Contains("units")) __score9++;
             var __score10 = 0;
             if (__jsonProps.Contains("coords")) __score10++;
-            if (__jsonProps.Contains("split_closed_faces")) __score10++;
             if (__jsonProps.Contains("type")) __score10++;
+            if (__jsonProps.Contains("units")) __score10++;
             var __score11 = 0;
             if (__jsonProps.Contains("coords")) __score11++;
             if (__jsonProps.Contains("split_closed_faces")) __score11++;
-            if (__jsonProps.Contains("target_representation")) __score11++;
             if (__jsonProps.Contains("type")) __score11++;
             var __score12 = 0;
             if (__jsonProps.Contains("coords")) __score12++;
+            if (__jsonProps.Contains("split_closed_faces")) __score12++;
+            if (__jsonProps.Contains("target_representation")) __score12++;
             if (__jsonProps.Contains("type")) __score12++;
-            if (__jsonProps.Contains("units")) __score12++;
             var __score13 = 0;
             if (__jsonProps.Contains("coords")) __score13++;
             if (__jsonProps.Contains("type")) __score13++;
             if (__jsonProps.Contains("units")) __score13++;
+            var __score14 = 0;
+            if (__jsonProps.Contains("coords")) __score14++;
+            if (__jsonProps.Contains("type")) __score14++;
+            if (__jsonProps.Contains("units")) __score14++;
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
@@ -96,6 +101,7 @@ namespace Zoo.JsonConverters
             if (__score11 > __bestScore) { __bestScore = __score11; __bestIndex = 11; }
             if (__score12 > __bestScore) { __bestScore = __score12; __bestIndex = 12; }
             if (__score13 > __bestScore) { __bestScore = __score13; __bestIndex = 13; }
+            if (__score14 > __bestScore) { __bestScore = __score14; __bestIndex = 14; }
 
             global::Zoo.InputFormat3dVariant1? inputFormat3dVariant1 = default;
             global::Zoo.InputFormat3dVariant2? inputFormat3dVariant2 = default;
@@ -111,6 +117,7 @@ namespace Zoo.JsonConverters
             global::Zoo.InputFormat3dVariant12? inputFormat3dVariant12 = default;
             global::Zoo.InputFormat3dVariant13? inputFormat3dVariant13 = default;
             global::Zoo.InputFormat3dVariant14? inputFormat3dVariant14 = default;
+            global::Zoo.InputFormat3dVariant15? inputFormat3dVariant15 = default;
             if (__bestIndex >= 0)
             {
                 if (__bestIndex == 0)
@@ -379,9 +386,28 @@ namespace Zoo.JsonConverters
                         // Legacy enum converters signal an incompatible JSON token with this exception.
                     }
                 }
+                else if (__bestIndex == 14)
+                {
+                    try
+                    {
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.InputFormat3dVariant15), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.InputFormat3dVariant15> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.InputFormat3dVariant15).Name}");
+                        inputFormat3dVariant15 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -402,7 +428,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -423,7 +449,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -444,7 +470,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -465,7 +491,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -486,7 +512,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -507,7 +533,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -528,7 +554,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -549,7 +575,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -570,7 +596,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -591,7 +617,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -612,7 +638,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -633,7 +659,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -654,7 +680,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null)
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
             {
                 try
                 {
@@ -662,6 +688,27 @@ namespace Zoo.JsonConverters
                     var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.InputFormat3dVariant14), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.InputFormat3dVariant14> ??
                                    throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.InputFormat3dVariant14).Name}");
                     inputFormat3dVariant14 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (inputFormat3dVariant1 == null && inputFormat3dVariant2 == null && inputFormat3dVariant3 == null && inputFormat3dVariant4 == null && inputFormat3dVariant5 == null && inputFormat3dVariant6 == null && inputFormat3dVariant7 == null && inputFormat3dVariant8 == null && inputFormat3dVariant9 == null && inputFormat3dVariant10 == null && inputFormat3dVariant11 == null && inputFormat3dVariant12 == null && inputFormat3dVariant13 == null && inputFormat3dVariant14 == null && inputFormat3dVariant15 == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.InputFormat3dVariant15), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.InputFormat3dVariant15> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.InputFormat3dVariant15).Name}");
+                    inputFormat3dVariant15 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
                 }
                 catch (global::System.Text.Json.JsonException)
                 {
@@ -702,7 +749,9 @@ namespace Zoo.JsonConverters
 
                 inputFormat3dVariant13,
 
-                inputFormat3dVariant14
+                inputFormat3dVariant14,
+
+                inputFormat3dVariant15
                 );
 
             return __value;
@@ -800,6 +849,12 @@ namespace Zoo.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.InputFormat3dVariant14), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.InputFormat3dVariant14?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.InputFormat3dVariant14).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickInputFormat3dVariant14(), typeInfo);
+            }
+            else if (value.IsInputFormat3dVariant15)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.InputFormat3dVariant15), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.InputFormat3dVariant15?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.InputFormat3dVariant15).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickInputFormat3dVariant15(), typeInfo);
             }
         }
     }

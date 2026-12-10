@@ -4,7 +4,7 @@
 namespace Zoo
 {
     /// <summary>
-    /// Rhino (3dm) file format
+    /// *ST**ereo**L**ithography format.
     /// </summary>
     public sealed partial class InputFormat3dVariant14
     {

@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
+    /// SolidWorks part (SLDPRT) format.
     /// </summary>
     public enum FileImportFormatVariant12
     {
         /// <summary>
         ///
         /// </summary>
-        Step,
+        Sldprt,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant12.Step => "step",
+                FileImportFormatVariant12.Sldprt => "sldprt",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "step" => FileImportFormatVariant12.Step,
+                "sldprt" => FileImportFormatVariant12.Sldprt,
                 _ => null,
             };
         }

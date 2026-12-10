@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// Autodesk Inventor part format.
+    /// The IGES file format. &lt;https://en.wikipedia.org/wiki/IGES&gt;
     /// </summary>
     public enum FileImportFormatVariant6
     {
         /// <summary>
         ///
         /// </summary>
-        Inventor,
+        Iges,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileImportFormatVariant6.Inventor => "inventor",
+                FileImportFormatVariant6.Iges => "iges",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "inventor" => FileImportFormatVariant6.Inventor,
+                "iges" => FileImportFormatVariant6.Iges,
                 _ => null,
             };
         }

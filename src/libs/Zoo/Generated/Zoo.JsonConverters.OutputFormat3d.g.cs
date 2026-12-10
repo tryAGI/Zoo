@@ -42,35 +42,39 @@ namespace Zoo.JsonConverters
             if (__jsonProps.Contains("views")) __score1++;
             var __score2 = 0;
             if (__jsonProps.Contains("coords")) __score2++;
-            if (__jsonProps.Contains("tessellation")) __score2++;
             if (__jsonProps.Contains("type")) __score2++;
             if (__jsonProps.Contains("units")) __score2++;
             var __score3 = 0;
             if (__jsonProps.Contains("coords")) __score3++;
-            if (__jsonProps.Contains("selection")) __score3++;
-            if (__jsonProps.Contains("storage")) __score3++;
             if (__jsonProps.Contains("tessellation")) __score3++;
             if (__jsonProps.Contains("type")) __score3++;
             if (__jsonProps.Contains("units")) __score3++;
             var __score4 = 0;
             if (__jsonProps.Contains("coords")) __score4++;
-            if (__jsonProps.Contains("created")) __score4++;
-            if (__jsonProps.Contains("presentation")) __score4++;
-            if (__jsonProps.Contains("schema")) __score4++;
+            if (__jsonProps.Contains("selection")) __score4++;
+            if (__jsonProps.Contains("storage")) __score4++;
+            if (__jsonProps.Contains("tessellation")) __score4++;
             if (__jsonProps.Contains("type")) __score4++;
             if (__jsonProps.Contains("units")) __score4++;
-            if (__jsonProps.Contains("views")) __score4++;
             var __score5 = 0;
             if (__jsonProps.Contains("coords")) __score5++;
-            if (__jsonProps.Contains("selection")) __score5++;
-            if (__jsonProps.Contains("storage")) __score5++;
-            if (__jsonProps.Contains("tessellation")) __score5++;
+            if (__jsonProps.Contains("created")) __score5++;
+            if (__jsonProps.Contains("presentation")) __score5++;
+            if (__jsonProps.Contains("schema")) __score5++;
             if (__jsonProps.Contains("type")) __score5++;
             if (__jsonProps.Contains("units")) __score5++;
+            if (__jsonProps.Contains("views")) __score5++;
             var __score6 = 0;
             if (__jsonProps.Contains("coords")) __score6++;
+            if (__jsonProps.Contains("selection")) __score6++;
+            if (__jsonProps.Contains("storage")) __score6++;
+            if (__jsonProps.Contains("tessellation")) __score6++;
             if (__jsonProps.Contains("type")) __score6++;
             if (__jsonProps.Contains("units")) __score6++;
+            var __score7 = 0;
+            if (__jsonProps.Contains("coords")) __score7++;
+            if (__jsonProps.Contains("type")) __score7++;
+            if (__jsonProps.Contains("units")) __score7++;
             var __bestScore = 0;
             var __bestIndex = -1;
             if (__score0 > __bestScore) { __bestScore = __score0; __bestIndex = 0; }
@@ -80,6 +84,7 @@ namespace Zoo.JsonConverters
             if (__score4 > __bestScore) { __bestScore = __score4; __bestIndex = 4; }
             if (__score5 > __bestScore) { __bestScore = __score5; __bestIndex = 5; }
             if (__score6 > __bestScore) { __bestScore = __score6; __bestIndex = 6; }
+            if (__score7 > __bestScore) { __bestScore = __score7; __bestIndex = 7; }
 
             global::Zoo.OutputFormat3dVariant1? outputFormat3dVariant1 = default;
             global::Zoo.OutputFormat3dVariant2? outputFormat3dVariant2 = default;
@@ -88,6 +93,7 @@ namespace Zoo.JsonConverters
             global::Zoo.OutputFormat3dVariant5? outputFormat3dVariant5 = default;
             global::Zoo.OutputFormat3dVariant6? outputFormat3dVariant6 = default;
             global::Zoo.OutputFormat3dVariant7? outputFormat3dVariant7 = default;
+            global::Zoo.OutputFormat3dVariant8? outputFormat3dVariant8 = default;
             if (__bestIndex >= 0)
             {
                 if (__bestIndex == 0)
@@ -223,9 +229,28 @@ namespace Zoo.JsonConverters
                         // Legacy enum converters signal an incompatible JSON token with this exception.
                     }
                 }
+                else if (__bestIndex == 7)
+                {
+                    try
+                    {
+                        var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.OutputFormat3dVariant8), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.OutputFormat3dVariant8> ??
+                                       throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.OutputFormat3dVariant8).Name}");
+                        outputFormat3dVariant8 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                    }
+                    catch (global::System.Text.Json.JsonException)
+                    {
+                    }
+                    catch (global::System.InvalidOperationException)
+                    {
+                    }
+                    catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                    {
+                        // Legacy enum converters signal an incompatible JSON token with this exception.
+                    }
+                }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -246,7 +271,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -267,7 +292,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -288,7 +313,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -309,7 +334,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -330,7 +355,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -351,7 +376,7 @@ namespace Zoo.JsonConverters
                 }
             }
 
-            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null)
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
             {
                 try
                 {
@@ -359,6 +384,27 @@ namespace Zoo.JsonConverters
                     var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.OutputFormat3dVariant7), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.OutputFormat3dVariant7> ??
                                    throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.OutputFormat3dVariant7).Name}");
                     outputFormat3dVariant7 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
+                }
+                catch (global::System.Text.Json.JsonException)
+                {
+                }
+                catch (global::System.InvalidOperationException)
+                {
+                }
+                catch (global::System.ArgumentOutOfRangeException __enumTokenException) when (__enumTokenException.ParamName == "reader")
+                {
+                    // Legacy enum converters signal an incompatible JSON token with this exception.
+                }
+            }
+
+            if (outputFormat3dVariant1 == null && outputFormat3dVariant2 == null && outputFormat3dVariant3 == null && outputFormat3dVariant4 == null && outputFormat3dVariant5 == null && outputFormat3dVariant6 == null && outputFormat3dVariant7 == null && outputFormat3dVariant8 == null)
+            {
+                try
+                {
+
+                    var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.OutputFormat3dVariant8), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.OutputFormat3dVariant8> ??
+                                   throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.OutputFormat3dVariant8).Name}");
+                    outputFormat3dVariant8 = global::System.Text.Json.JsonSerializer.Deserialize(__rawJson, typeInfo);
                 }
                 catch (global::System.Text.Json.JsonException)
                 {
@@ -385,7 +431,9 @@ namespace Zoo.JsonConverters
 
                 outputFormat3dVariant6,
 
-                outputFormat3dVariant7
+                outputFormat3dVariant7,
+
+                outputFormat3dVariant8
                 );
 
             return __value;
@@ -441,6 +489,12 @@ namespace Zoo.JsonConverters
                 var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.OutputFormat3dVariant7), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.OutputFormat3dVariant7?> ??
                                throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.OutputFormat3dVariant7).Name}");
                 global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickOutputFormat3dVariant7(), typeInfo);
+            }
+            else if (value.IsOutputFormat3dVariant8)
+            {
+                var typeInfo = typeInfoResolver.GetTypeInfo(typeof(global::Zoo.OutputFormat3dVariant8), options) as global::System.Text.Json.Serialization.Metadata.JsonTypeInfo<global::Zoo.OutputFormat3dVariant8?> ??
+                               throw new global::System.InvalidOperationException($"Cannot get type info for {typeof(global::Zoo.OutputFormat3dVariant8).Name}");
+                global::System.Text.Json.JsonSerializer.Serialize(writer, value.PickOutputFormat3dVariant8(), typeInfo);
             }
         }
     }

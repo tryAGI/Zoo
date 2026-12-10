@@ -4,7 +4,7 @@
 namespace Zoo
 {
     /// <summary>
-    /// Rhino (3dm) file format
+    /// *ST**ereo**L**ithography format.
     /// </summary>
     public sealed partial class OutputFormat3dVariant7
     {
@@ -16,6 +16,28 @@ namespace Zoo
         [global::System.Text.Json.Serialization.JsonPropertyName("coords")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::Zoo.CoordinateSystem Coords { get; set; }
+
+        /// <summary>
+        /// Export selection.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("selection")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.SelectionJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Zoo.Selection Selection { get; set; }
+
+        /// <summary>
+        /// Export storage.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("storage")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Zoo.JsonConverters.StlStorageJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required global::Zoo.StlStorage Storage { get; set; }
+
+        /// <summary>
+        /// Settings used when generating a mesh from CAD surfaces.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("tessellation")]
+        public global::Zoo.TessellationOptions? Tessellation { get; set; }
 
         /// <summary>
         ///
@@ -47,9 +69,18 @@ namespace Zoo
         /// Defaults to the [KittyCAD co-ordinate system].<br/>
         /// [KittyCAD co-ordinate system]: ../coord/constant.KITTYCAD.html
         /// </param>
+        /// <param name="selection">
+        /// Export selection.
+        /// </param>
+        /// <param name="storage">
+        /// Export storage.
+        /// </param>
         /// <param name="units">
         /// Export length unit.<br/>
         /// Defaults to millimeters.
+        /// </param>
+        /// <param name="tessellation">
+        /// Settings used when generating a mesh from CAD surfaces.
         /// </param>
         /// <param name="type"></param>
 #if NET7_0_OR_GREATER
@@ -57,10 +88,16 @@ namespace Zoo
 #endif
         public OutputFormat3dVariant7(
             global::Zoo.CoordinateSystem coords,
+            global::Zoo.Selection selection,
+            global::Zoo.StlStorage storage,
             global::Zoo.UnitLength units,
+            global::Zoo.TessellationOptions? tessellation,
             global::Zoo.OutputFormat3dVariant7Type type)
         {
             this.Coords = coords ?? throw new global::System.ArgumentNullException(nameof(coords));
+            this.Selection = selection;
+            this.Storage = storage;
+            this.Tessellation = tessellation;
             this.Type = type;
             this.Units = units;
         }

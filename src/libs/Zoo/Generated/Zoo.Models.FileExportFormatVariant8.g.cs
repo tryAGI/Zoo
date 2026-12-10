@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The 3DM file format. &lt;https://deepwiki.com/mcneel/rhino3dm/6.1-3dm-file-format&gt;
+    /// The STL file format. &lt;https://en.wikipedia.org/wiki/STL_(file_format)&gt;
     /// </summary>
     public enum FileExportFormatVariant8
     {
         /// <summary>
-        /// //deepwiki.com/mcneel/rhino3dm/6.1-3dm-file-format&gt;
+        ///
         /// </summary>
-        Rhino,
+        Stl,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileExportFormatVariant8.Rhino => "rhino",
+                FileExportFormatVariant8.Stl => "stl",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "rhino" => FileExportFormatVariant8.Rhino,
+                "stl" => FileExportFormatVariant8.Stl,
                 _ => null,
             };
         }

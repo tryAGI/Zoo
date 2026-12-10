@@ -126,7 +126,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant3' but the value was {ToString()}.");
 
         /// <summary>
-        /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
+        /// The IGES file format. &lt;https://en.wikipedia.org/wiki/IGES&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileExportFormatVariant4? FileExportFormatVariant4 { get; init; }
@@ -163,7 +163,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant4' but the value was {ToString()}.");
 
         /// <summary>
-        /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
+        /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileExportFormatVariant5? FileExportFormatVariant5 { get; init; }
@@ -200,7 +200,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant5' but the value was {ToString()}.");
 
         /// <summary>
-        /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
+        /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileExportFormatVariant6? FileExportFormatVariant6 { get; init; }
@@ -237,7 +237,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant6' but the value was {ToString()}.");
 
         /// <summary>
-        /// The STL file format. &lt;https://en.wikipedia.org/wiki/STL_(file_format)&gt;
+        /// The STEP file format. &lt;https://en.wikipedia.org/wiki/ISO_10303-21&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileExportFormatVariant7? FileExportFormatVariant7 { get; init; }
@@ -274,7 +274,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant7' but the value was {ToString()}.");
 
         /// <summary>
-        /// The 3DM file format. &lt;https://deepwiki.com/mcneel/rhino3dm/6.1-3dm-file-format&gt;
+        /// The STL file format. &lt;https://en.wikipedia.org/wiki/STL_(file_format)&gt;
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.FileExportFormatVariant8? FileExportFormatVariant8 { get; init; }
@@ -309,6 +309,43 @@ namespace Zoo
         public global::Zoo.FileExportFormatVariant8 PickFileExportFormatVariant8() => FileExportFormatVariant8 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant8' but the value was {ToString()}.");
+
+        /// <summary>
+        /// The 3DM file format. &lt;https://deepwiki.com/mcneel/rhino3dm/6.1-3dm-file-format&gt;
+        /// </summary>
+#if NET6_0_OR_GREATER
+        public global::Zoo.FileExportFormatVariant9? FileExportFormatVariant9 { get; init; }
+#else
+        public global::Zoo.FileExportFormatVariant9? FileExportFormatVariant9 { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(FileExportFormatVariant9))]
+#endif
+        public bool IsFileExportFormatVariant9 => FileExportFormatVariant9 != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickFileExportFormatVariant9(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Zoo.FileExportFormatVariant9? value)
+        {
+            value = FileExportFormatVariant9;
+            return IsFileExportFormatVariant9;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.FileExportFormatVariant9 PickFileExportFormatVariant9() => FileExportFormatVariant9 is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'FileExportFormatVariant9' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
@@ -496,6 +533,29 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator FileExportFormat(global::Zoo.FileExportFormatVariant9 value) => new FileExportFormat((global::Zoo.FileExportFormatVariant9?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Zoo.FileExportFormatVariant9?(FileExportFormat @this) => @this.FileExportFormatVariant9;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public FileExportFormat(global::Zoo.FileExportFormatVariant9? value)
+        {
+            FileExportFormatVariant9 = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static FileExportFormat FromFileExportFormatVariant9(global::Zoo.FileExportFormatVariant9? value) => new FileExportFormat(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public FileExportFormat(
             global::Zoo.FileExportFormatVariant1? fileExportFormatVariant1,
             global::Zoo.FileExportFormatVariant2? fileExportFormatVariant2,
@@ -504,7 +564,8 @@ namespace Zoo
             global::Zoo.FileExportFormatVariant5? fileExportFormatVariant5,
             global::Zoo.FileExportFormatVariant6? fileExportFormatVariant6,
             global::Zoo.FileExportFormatVariant7? fileExportFormatVariant7,
-            global::Zoo.FileExportFormatVariant8? fileExportFormatVariant8
+            global::Zoo.FileExportFormatVariant8? fileExportFormatVariant8,
+            global::Zoo.FileExportFormatVariant9? fileExportFormatVariant9
             )
         {
             FileExportFormatVariant1 = fileExportFormatVariant1;
@@ -515,12 +576,14 @@ namespace Zoo
             FileExportFormatVariant6 = fileExportFormatVariant6;
             FileExportFormatVariant7 = fileExportFormatVariant7;
             FileExportFormatVariant8 = fileExportFormatVariant8;
+            FileExportFormatVariant9 = fileExportFormatVariant9;
         }
 
         /// <summary>
         ///
         /// </summary>
         public object? Object =>
+            FileExportFormatVariant9 as object ??
             FileExportFormatVariant8 as object ??
             FileExportFormatVariant7 as object ??
             FileExportFormatVariant6 as object ??
@@ -542,7 +605,8 @@ namespace Zoo
             FileExportFormatVariant5?.ToValueString() ??
             FileExportFormatVariant6?.ToValueString() ??
             FileExportFormatVariant7?.ToValueString() ??
-            FileExportFormatVariant8?.ToValueString()
+            FileExportFormatVariant8?.ToValueString() ??
+            FileExportFormatVariant9?.ToValueString()
             ;
 
         /// <summary>
@@ -550,7 +614,7 @@ namespace Zoo
         /// </summary>
         public bool Validate()
         {
-            return IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && IsFileExportFormatVariant8;
+            return IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && IsFileExportFormatVariant8 && !IsFileExportFormatVariant9 || !IsFileExportFormatVariant1 && !IsFileExportFormatVariant2 && !IsFileExportFormatVariant3 && !IsFileExportFormatVariant4 && !IsFileExportFormatVariant5 && !IsFileExportFormatVariant6 && !IsFileExportFormatVariant7 && !IsFileExportFormatVariant8 && IsFileExportFormatVariant9;
         }
 
         /// <summary>
@@ -565,6 +629,7 @@ namespace Zoo
             global::System.Func<global::Zoo.FileExportFormatVariant6?, TResult>? fileExportFormatVariant6 = null,
             global::System.Func<global::Zoo.FileExportFormatVariant7?, TResult>? fileExportFormatVariant7 = null,
             global::System.Func<global::Zoo.FileExportFormatVariant8?, TResult>? fileExportFormatVariant8 = null,
+            global::System.Func<global::Zoo.FileExportFormatVariant9?, TResult>? fileExportFormatVariant9 = null,
             bool validate = true)
         {
             if (validate)
@@ -604,6 +669,10 @@ namespace Zoo
             {
                 return fileExportFormatVariant8(__value7);
             }
+            else if (FileExportFormatVariant9 is { } __value8 && fileExportFormatVariant9 != null)
+            {
+                return fileExportFormatVariant9(__value8);
+            }
 
             return default(TResult);
         }
@@ -627,6 +696,8 @@ namespace Zoo
             global::System.Action<global::Zoo.FileExportFormatVariant7?>? fileExportFormatVariant7 = null,
 
             global::System.Action<global::Zoo.FileExportFormatVariant8?>? fileExportFormatVariant8 = null,
+
+            global::System.Action<global::Zoo.FileExportFormatVariant9?>? fileExportFormatVariant9 = null,
             bool validate = true)
         {
             if (validate)
@@ -665,6 +736,10 @@ namespace Zoo
             else if (FileExportFormatVariant8 is { } __value7)
             {
                 fileExportFormatVariant8?.Invoke(__value7);
+            }
+            else if (FileExportFormatVariant9 is { } __value8)
+            {
+                fileExportFormatVariant9?.Invoke(__value8);
             }
         }
 
@@ -680,6 +755,7 @@ namespace Zoo
             global::System.Action<global::Zoo.FileExportFormatVariant6?>? fileExportFormatVariant6 = null,
             global::System.Action<global::Zoo.FileExportFormatVariant7?>? fileExportFormatVariant7 = null,
             global::System.Action<global::Zoo.FileExportFormatVariant8?>? fileExportFormatVariant8 = null,
+            global::System.Action<global::Zoo.FileExportFormatVariant9?>? fileExportFormatVariant9 = null,
             bool validate = true)
         {
             if (validate)
@@ -718,6 +794,10 @@ namespace Zoo
             else if (FileExportFormatVariant8 is { } __value7)
             {
                 fileExportFormatVariant8?.Invoke(__value7);
+            }
+            else if (FileExportFormatVariant9 is { } __value8)
+            {
+                fileExportFormatVariant9?.Invoke(__value8);
             }
         }
 
@@ -744,6 +824,8 @@ namespace Zoo
                 typeof(global::Zoo.FileExportFormatVariant7),
                 FileExportFormatVariant8,
                 typeof(global::Zoo.FileExportFormatVariant8),
+                FileExportFormatVariant9,
+                typeof(global::Zoo.FileExportFormatVariant9),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -767,7 +849,8 @@ namespace Zoo
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.FileExportFormatVariant5?>.Default.Equals(FileExportFormatVariant5, other.FileExportFormatVariant5) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.FileExportFormatVariant6?>.Default.Equals(FileExportFormatVariant6, other.FileExportFormatVariant6) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.FileExportFormatVariant7?>.Default.Equals(FileExportFormatVariant7, other.FileExportFormatVariant7) &&
-                global::System.Collections.Generic.EqualityComparer<global::Zoo.FileExportFormatVariant8?>.Default.Equals(FileExportFormatVariant8, other.FileExportFormatVariant8)
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.FileExportFormatVariant8?>.Default.Equals(FileExportFormatVariant8, other.FileExportFormatVariant8) &&
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.FileExportFormatVariant9?>.Default.Equals(FileExportFormatVariant9, other.FileExportFormatVariant9)
                 ;
         }
 

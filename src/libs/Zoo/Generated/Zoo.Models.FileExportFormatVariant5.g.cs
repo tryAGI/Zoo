@@ -4,14 +4,14 @@
 namespace Zoo
 {
     /// <summary>
-    /// The PLY file format. &lt;https://en.wikipedia.org/wiki/PLY_(file_format)&gt;
+    /// The OBJ file format. &lt;https://en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
     /// </summary>
     public enum FileExportFormatVariant5
     {
         /// <summary>
-        ///
+        /// //en.wikipedia.org/wiki/Wavefront_.obj_file&gt; It may or may not have an an attached material (mtl // mtllib) within the file, but we interact with it as if it does not.
         /// </summary>
-        Ply,
+        Obj,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                FileExportFormatVariant5.Ply => "ply",
+                FileExportFormatVariant5.Obj => "obj",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "ply" => FileExportFormatVariant5.Ply,
+                "obj" => FileExportFormatVariant5.Obj,
                 _ => null,
             };
         }

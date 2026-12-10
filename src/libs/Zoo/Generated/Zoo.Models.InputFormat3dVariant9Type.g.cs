@@ -11,7 +11,7 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
-        Parasolid,
+        Obj,
     }
 
     /// <summary>
@@ -26,7 +26,7 @@ namespace Zoo
         {
             return value switch
             {
-                InputFormat3dVariant9Type.Parasolid => "parasolid",
+                InputFormat3dVariant9Type.Obj => "obj",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -37,7 +37,7 @@ namespace Zoo
         {
             return value switch
             {
-                "parasolid" => InputFormat3dVariant9Type.Parasolid,
+                "obj" => InputFormat3dVariant9Type.Obj,
                 _ => null,
             };
         }

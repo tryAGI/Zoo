@@ -84,7 +84,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant2' but the value was {ToString()}.");
 
         /// <summary>
-        /// Wavefront OBJ format.
+        /// Initial Graphics Exchange Specification (IGES) format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.OutputFormat3dVariant3? OutputFormat3dVariant3 { get; init; }
@@ -121,7 +121,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant3' but the value was {ToString()}.");
 
         /// <summary>
-        /// The PLY Polygon File Format.
+        /// Wavefront OBJ format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.OutputFormat3dVariant4? OutputFormat3dVariant4 { get; init; }
@@ -158,7 +158,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant4' but the value was {ToString()}.");
 
         /// <summary>
-        /// ISO 10303-21 (STEP) format.
+        /// The PLY Polygon File Format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.OutputFormat3dVariant5? OutputFormat3dVariant5 { get; init; }
@@ -195,7 +195,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant5' but the value was {ToString()}.");
 
         /// <summary>
-        /// *ST**ereo**L**ithography format.
+        /// ISO 10303-21 (STEP) format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.OutputFormat3dVariant6? OutputFormat3dVariant6 { get; init; }
@@ -232,7 +232,7 @@ namespace Zoo
             : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant6' but the value was {ToString()}.");
 
         /// <summary>
-        /// Rhino (3dm) file format
+        /// *ST**ereo**L**ithography format.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Zoo.OutputFormat3dVariant7? OutputFormat3dVariant7 { get; init; }
@@ -267,6 +267,43 @@ namespace Zoo
         public global::Zoo.OutputFormat3dVariant7 PickOutputFormat3dVariant7() => OutputFormat3dVariant7 is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant7' but the value was {ToString()}.");
+
+        /// <summary>
+        /// Rhino (3dm) file format
+        /// </summary>
+#if NET6_0_OR_GREATER
+        public global::Zoo.OutputFormat3dVariant8? OutputFormat3dVariant8 { get; init; }
+#else
+        public global::Zoo.OutputFormat3dVariant8? OutputFormat3dVariant8 { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(OutputFormat3dVariant8))]
+#endif
+        public bool IsOutputFormat3dVariant8 => OutputFormat3dVariant8 != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickOutputFormat3dVariant8(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Zoo.OutputFormat3dVariant8? value)
+        {
+            value = OutputFormat3dVariant8;
+            return IsOutputFormat3dVariant8;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Zoo.OutputFormat3dVariant8 PickOutputFormat3dVariant8() => OutputFormat3dVariant8 is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'OutputFormat3dVariant8' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
@@ -431,6 +468,29 @@ namespace Zoo
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator OutputFormat3d(global::Zoo.OutputFormat3dVariant8 value) => new OutputFormat3d((global::Zoo.OutputFormat3dVariant8?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Zoo.OutputFormat3dVariant8?(OutputFormat3d @this) => @this.OutputFormat3dVariant8;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public OutputFormat3d(global::Zoo.OutputFormat3dVariant8? value)
+        {
+            OutputFormat3dVariant8 = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static OutputFormat3d FromOutputFormat3dVariant8(global::Zoo.OutputFormat3dVariant8? value) => new OutputFormat3d(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public OutputFormat3d(
             global::Zoo.OutputFormat3dVariant1? outputFormat3dVariant1,
             global::Zoo.OutputFormat3dVariant2? outputFormat3dVariant2,
@@ -438,7 +498,8 @@ namespace Zoo
             global::Zoo.OutputFormat3dVariant4? outputFormat3dVariant4,
             global::Zoo.OutputFormat3dVariant5? outputFormat3dVariant5,
             global::Zoo.OutputFormat3dVariant6? outputFormat3dVariant6,
-            global::Zoo.OutputFormat3dVariant7? outputFormat3dVariant7
+            global::Zoo.OutputFormat3dVariant7? outputFormat3dVariant7,
+            global::Zoo.OutputFormat3dVariant8? outputFormat3dVariant8
             )
         {
             OutputFormat3dVariant1 = outputFormat3dVariant1;
@@ -448,12 +509,14 @@ namespace Zoo
             OutputFormat3dVariant5 = outputFormat3dVariant5;
             OutputFormat3dVariant6 = outputFormat3dVariant6;
             OutputFormat3dVariant7 = outputFormat3dVariant7;
+            OutputFormat3dVariant8 = outputFormat3dVariant8;
         }
 
         /// <summary>
         ///
         /// </summary>
         public object? Object =>
+            OutputFormat3dVariant8 as object ??
             OutputFormat3dVariant7 as object ??
             OutputFormat3dVariant6 as object ??
             OutputFormat3dVariant5 as object ??
@@ -473,7 +536,8 @@ namespace Zoo
             OutputFormat3dVariant4?.ToString() ??
             OutputFormat3dVariant5?.ToString() ??
             OutputFormat3dVariant6?.ToString() ??
-            OutputFormat3dVariant7?.ToString()
+            OutputFormat3dVariant7?.ToString() ??
+            OutputFormat3dVariant8?.ToString()
             ;
 
         /// <summary>
@@ -481,7 +545,7 @@ namespace Zoo
         /// </summary>
         public bool Validate()
         {
-            return IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 || !IsOutputFormat3dVariant1 && IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && IsOutputFormat3dVariant7;
+            return IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && IsOutputFormat3dVariant7 && !IsOutputFormat3dVariant8 || !IsOutputFormat3dVariant1 && !IsOutputFormat3dVariant2 && !IsOutputFormat3dVariant3 && !IsOutputFormat3dVariant4 && !IsOutputFormat3dVariant5 && !IsOutputFormat3dVariant6 && !IsOutputFormat3dVariant7 && IsOutputFormat3dVariant8;
         }
 
         /// <summary>
@@ -495,6 +559,7 @@ namespace Zoo
             global::System.Func<global::Zoo.OutputFormat3dVariant5, TResult>? outputFormat3dVariant5 = null,
             global::System.Func<global::Zoo.OutputFormat3dVariant6, TResult>? outputFormat3dVariant6 = null,
             global::System.Func<global::Zoo.OutputFormat3dVariant7, TResult>? outputFormat3dVariant7 = null,
+            global::System.Func<global::Zoo.OutputFormat3dVariant8, TResult>? outputFormat3dVariant8 = null,
             bool validate = true)
         {
             if (validate)
@@ -530,6 +595,10 @@ namespace Zoo
             {
                 return outputFormat3dVariant7(__value6);
             }
+            else if (OutputFormat3dVariant8 is { } __value7 && outputFormat3dVariant8 != null)
+            {
+                return outputFormat3dVariant8(__value7);
+            }
 
             return default(TResult);
         }
@@ -551,6 +620,8 @@ namespace Zoo
             global::System.Action<global::Zoo.OutputFormat3dVariant6>? outputFormat3dVariant6 = null,
 
             global::System.Action<global::Zoo.OutputFormat3dVariant7>? outputFormat3dVariant7 = null,
+
+            global::System.Action<global::Zoo.OutputFormat3dVariant8>? outputFormat3dVariant8 = null,
             bool validate = true)
         {
             if (validate)
@@ -585,6 +656,10 @@ namespace Zoo
             else if (OutputFormat3dVariant7 is { } __value6)
             {
                 outputFormat3dVariant7?.Invoke(__value6);
+            }
+            else if (OutputFormat3dVariant8 is { } __value7)
+            {
+                outputFormat3dVariant8?.Invoke(__value7);
             }
         }
 
@@ -599,6 +674,7 @@ namespace Zoo
             global::System.Action<global::Zoo.OutputFormat3dVariant5>? outputFormat3dVariant5 = null,
             global::System.Action<global::Zoo.OutputFormat3dVariant6>? outputFormat3dVariant6 = null,
             global::System.Action<global::Zoo.OutputFormat3dVariant7>? outputFormat3dVariant7 = null,
+            global::System.Action<global::Zoo.OutputFormat3dVariant8>? outputFormat3dVariant8 = null,
             bool validate = true)
         {
             if (validate)
@@ -633,6 +709,10 @@ namespace Zoo
             else if (OutputFormat3dVariant7 is { } __value6)
             {
                 outputFormat3dVariant7?.Invoke(__value6);
+            }
+            else if (OutputFormat3dVariant8 is { } __value7)
+            {
+                outputFormat3dVariant8?.Invoke(__value7);
             }
         }
 
@@ -657,6 +737,8 @@ namespace Zoo
                 typeof(global::Zoo.OutputFormat3dVariant6),
                 OutputFormat3dVariant7,
                 typeof(global::Zoo.OutputFormat3dVariant7),
+                OutputFormat3dVariant8,
+                typeof(global::Zoo.OutputFormat3dVariant8),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -679,7 +761,8 @@ namespace Zoo
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.OutputFormat3dVariant4?>.Default.Equals(OutputFormat3dVariant4, other.OutputFormat3dVariant4) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.OutputFormat3dVariant5?>.Default.Equals(OutputFormat3dVariant5, other.OutputFormat3dVariant5) &&
                 global::System.Collections.Generic.EqualityComparer<global::Zoo.OutputFormat3dVariant6?>.Default.Equals(OutputFormat3dVariant6, other.OutputFormat3dVariant6) &&
-                global::System.Collections.Generic.EqualityComparer<global::Zoo.OutputFormat3dVariant7?>.Default.Equals(OutputFormat3dVariant7, other.OutputFormat3dVariant7)
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.OutputFormat3dVariant7?>.Default.Equals(OutputFormat3dVariant7, other.OutputFormat3dVariant7) &&
+                global::System.Collections.Generic.EqualityComparer<global::Zoo.OutputFormat3dVariant8?>.Default.Equals(OutputFormat3dVariant8, other.OutputFormat3dVariant8)
                 ;
         }
 
