@@ -4,7 +4,7 @@
 namespace Zoo
 {
     /// <summary>
-    /// The output of the model in the given file format the user requested, base64 encoded. The key of the map is the path of the output file.
+    /// In JSON, each output file in the requested format is encoded using URL-safe Base64 without padding. The key of the map is the path of the output file.
     /// </summary>
     public sealed partial class TextToCadResponseVariant1Outputs
     {
