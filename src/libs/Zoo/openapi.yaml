@@ -489,7 +489,7 @@
                   "title": "String",
                   "type": "string"
                 },
-                "description": "The output of the model in the given file format the user requested, base64 encoded. The key of the map is the path of the output file.",
+                "description": "In JSON, each output file in the requested format is encoded using URL-safe Base64 without padding. The key of the map is the path of the output file.",
                 "type": "object"
               },
               "prompt": {
@@ -1938,7 +1938,7 @@
                   "title": "String",
                   "type": "string"
                 },
-                "description": "The output of the model in the given file format the user requested, base64 encoded. The key of the map is the path of the output file.",
+                "description": "In JSON, each output file in the requested format is encoded using URL-safe Base64 without padding. The key of the map is the path of the output file.",
                 "type": "object"
               },
               "prompt": {

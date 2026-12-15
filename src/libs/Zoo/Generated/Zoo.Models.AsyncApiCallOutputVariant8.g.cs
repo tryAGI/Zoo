@@ -85,7 +85,7 @@ namespace Zoo
         public required global::Zoo.FileExportFormat OutputFormat { get; set; }
 
         /// <summary>
-        /// The output of the model in the given file format the user requested, base64 encoded. The key of the map is the path of the output file.
+        /// In JSON, each output file in the requested format is encoded using URL-safe Base64 without padding. The key of the map is the path of the output file.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("outputs")]
         public global::System.Collections.Generic.Dictionary<string, byte[]>? Outputs { get; set; }
@@ -188,7 +188,7 @@ namespace Zoo
         /// The version of kcl requested.
         /// </param>
         /// <param name="outputs">
-        /// The output of the model in the given file format the user requested, base64 encoded. The key of the map is the path of the output file.
+        /// In JSON, each output file in the requested format is encoded using URL-safe Base64 without padding. The key of the map is the path of the output file.
         /// </param>
         /// <param name="startedAt">
         /// The time and date the API call was started.
